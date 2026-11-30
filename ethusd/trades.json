@@ -3526,16 +3526,25 @@
   },
   "invalidation": "H1 body close < 1634.97 (OTE 79% / низ M5 bull FVG 1635.00) до fill → снять неисполненные части; 1691.27 снят до fill → TP1 = 1728.59 (условный); 1728.59 взят до fill → снять обе части; 23:59 → снять. После fill SL 1615.00 не трогать (v3). H1 close < 1620.00 = H1 CHoCH↓ → лонг-биас снят, план Б.",
   "be_rule": "SL обеих частей → средний вход исполненных частей после TP1 или после M5 BOS↑ с protected low выше L2 1655.08",
-  "status": "PENDING",
-  "filled_at": null,
-  "filled_legs": null,
+  "status": "OPEN",
+  "filled_at": "2026-11-30T10:10:00+01:00",
+  "filled_legs": "L1+L2",
   "closed_at": null,
   "result_r": null,
   "result_usd": null,
-  "closest_approach": 16.9,
+  "closest_approach": 0.0,
   "ambiguous": false,
   "adjusted": false,
   "review": null,
-  "last_checked": "2026-11-30T08:00:00+01:00"
+  "last_checked": "2026-11-30T14:00:00+01:00",
+  "l1_status": "ИСПОЛНЕН: L1 1647.08 — M5 13:05 (O 1653.35 → L 1642.60 sweep Asia low 1643.35, C 1648.36); H1 close min до fill 1649.33 (10:00) > 1634.97 — инвалидации не было",
+  "max_approach": {
+   "price": 1642.6,
+   "at": "2026-11-30T13:05:00+01:00",
+   "to_l2_usd": 0.0,
+   "to_l1_usd": 0.0,
+   "note": "L2 1655.08 — M5 10:10 (L 1652.95), L1 1647.08 — M5 13:05 (L 1642.60); до fill max 1674.76 (08:00) — 1691.27 не снят, TP1 остаётся 1691.27; после fill max 1669.90 (13:50)"
+  },
+  "mgmt": "30.11 день (14:08): ИСПОЛНЕН L1+L2, В РАБОТЕ — L2 1655.08 fill M5 10:10, L1 1647.08 M5 13:05 (sweep Asia low до 1642.60). После fill min 1642.60 (SL в 27.60$) / max 1669.90; SL 1615.00 и TP1 1691.27 не задеты; BE-условие не выполнено (M5 BOS 13:50 есть, protected low 1648.03 < L2 1655.08). Плавающий 14:08 (1657.54): L1 +10.46 / L2 +2.46 → +6.46$/ETH = +0.18R. Решение 4Д: оставить как есть."
  }
 ]
