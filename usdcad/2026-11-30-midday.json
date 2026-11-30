@@ -1,0 +1,22 @@
+{
+ "date": "2026-11-30",
+ "created_at": "2026-11-30T13:05:00+01:00",
+ "price_at_creation": 1.42827,
+ "morning_order_status": "ИСПОЛНЕН 08:35 (high 1.42686 >= 1.42663), MFE 6.6 пипса (1.42597 10:15), TP1 1.42514 не взят, SL 1.42863 не задет (max 1.42844 13:00, 1.9 пипса)",
+ "morning_order_decision": "закрыть по рынку 13:05 ~1.42827 (SL перенесён в рынок): H1 body close 10:00 1.42772 и 12:00 1.42811 выше EQH 1.42763 = утреннее правило 'short bias off'; новый EQH 1.42839/40/44 в 1.9 пипса под SL, CAD GDP 14:30. Итог -16.4 пипса / -0.82R / ~-$115 на 1.00 лот",
+ "setup_valid": false,
+ "bias": "none",
+ "order": null,
+ "new_order": false,
+ "invalidation": {"level": null, "rule": "нового ордера нет. После 14:45: short только после sweep EQH 1.42844 + H1 body close назад под 1.42746; long только после sweep M5 EQL 1.42746/47 + M5 CHoCH вверх и не выше 85% D1 (1.43165)"},
+ "levels": {"asia_high": 1.4276, "asia_low": 1.42514, "london_high": 1.42844, "london_low": 1.42544,
+   "pdh": 1.42619, "pdl": 1.42221, "pwh": 1.43845, "pwl": 1.41901, "eqh": [1.42839, 1.4284, 1.42844], "eql": [1.42339, 1.4235],
+   "m5_eql": [1.42746, 1.42747], "m5_bull_fvg": [1.42709, 1.42735], "h1_strong_low": 1.42597,
+   "d1_range_high": 1.43845, "d1_range_low": 1.39311, "d1_eq": 1.41578, "week_open": 1.42388,
+   "h4_lh": 1.42944, "h4_bear_ob": [1.42758, 1.42931]},
+ "swept_since_morning": ["PDH 1.42619 (повторно 08:10)", "Asia high / EQH 1.42760/62/63 (10:50-10:55, H1 body close 10:00 1.42772)", "M5 EQH 1.42650/60 (08:35)"],
+ "d1_change": "D1 down без изменений, цена поднялась с 72% до 77% range - глубже в premium, в H4 bear OB 1.42758-1.42931",
+ "h4_context": "H4 (ресемпл): major down (LH 1.42944 / LL 1.41901), внутренняя структура вверх HL 1.42221 -> 1.42350, бар 08-12 закрыт 1.42765 в теле H4 bear OB. H1: BOS up 10:00 над EQH 1.42763, HH 1.42844, Strong Low 1.42597 - H4/H1 разошлись.",
+ "news": [{"time": "2026-11-30T14:30:00+01:00", "country": "CAD", "title": "GDP m/m"}],
+ "warnings": ["H4/H1 diverge: H1 BOS up внутри H4 bear OB - нет стороны для лимита", "RR к TP1 < 1:2: long от FVG 1.42735 -> EQH 1.42844 0.44R; short над EQH -> M5 EQL 1.42750 0.6R", "CAD GDP 14:30 - блэкаут 13:30-14:45, любой лимит сейчас стоит в блэкауте", "D1 77% premium против long"]
+}
