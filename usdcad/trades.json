@@ -1595,16 +1595,44 @@
   "price_at_creation": 1.42636,
   "created_at": "2026-12-01T07:10:00+01:00",
   "expires": "2026-12-01T23:59:00+01:00",
+  "status": "INVALIDATED",
+  "filled_at": null,
+  "closed_at": "2026-12-01T09:05:00+01:00",
+  "result_r": null,
+  "result_pips": null,
+  "closest_approach": 7.0,
+  "ambiguous": false,
+  "adjusted": false,
+  "review": {
+   "cause": "NO_PULLBACK",
+   "note": "SELL 1.42740 at the H1 bear FVG near edge 10.4 pips above price: the pre-London bounce capped at 1.42670 (07:50, 7.0 pips short, 33% of path) under the Asia EQH 1.42672/79/84; London 08:20 took TP1 1.42592 and the 09:00 bar TP2 1.42519 (low 1.42447, H4 internal HL broken) before a fill -> cancelled. Direction right (-19 pips from creation), 0R paid. 17th NO_PULLBACK."
+  },
+  "last_checked": "2026-12-01T13:05:00+01:00",
+  "note": "H1 bear FVG near edge 1.42730 / 50% of the 1.42894->1.42592 leg, after H1 CHoCH down 04:00; SL over PDH 1.42917 +10; 10.4 pips from price; RR 0.53. | Midday 13:05: INVALIDATED 09:00 - TP2 1.42519 traded before fill (low 1.42447), closest 7.0 pips (1.42670 07:50)."
+ },
+ {
+  "id": "2026-12-01-pm",
+  "side": "SELL",
+  "basis": "FVG",
+  "entry": 1.42676,
+  "sl": 1.4283,
+  "tp1": 1.4251,
+  "rr_tp1": 1.08,
+  "zone_high": 1.42723,
+  "zone_low": 1.42672,
+  "price_at_creation": 1.4257,
+  "created_at": "2026-12-01T13:15:00+01:00",
+  "expires": "2026-12-01T23:59:00+01:00",
   "status": "PENDING",
   "filled_at": null,
   "closed_at": null,
   "result_r": null,
   "result_pips": null,
-  "closest_approach": 10.4,
+  "closest_approach": 10.6,
   "ambiguous": false,
   "adjusted": false,
   "review": null,
-  "last_checked": "2026-12-01T07:05:00+01:00",
-  "note": "H1 bear FVG near edge 1.42730 / 50% of the 1.42894->1.42592 leg, after H1 CHoCH down 04:00; SL over PDH 1.42917 +10; 10.4 pips from price; RR 0.53."
+  "last_checked": "2026-12-01T13:05:00+01:00",
+  "note": "Near edge of the H1 bear FVG 1.42672-1.42723 (03:00/05:00) = 50% of the H1 leg 1.42894->1.42447, 0.4 pip above the unswept pre-London M5 EQH 1.42661/70/72 (shorts mirror); M5 correction from the London low 1.42447 (HL 1.42489/1.42505/1.42605) runs into it. SL 2.2 over the H1 03:00 high 1.42808 (beyond FVG1 1.42730-88). TP1 M5 EQL 1.42505/18/22, TP2 London low 1.42447, TP3 Fri low 1.42350. H4 BOS down 09:00 through HL 1.42519, H1/D1 down, D1 ~72% premium; no red news, ISM 16:00 medium; RR to TP1 1.08."
  }
 ]

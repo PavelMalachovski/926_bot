@@ -1,0 +1,106 @@
+{
+ "date": "2026-12-01",
+ "created_at": "2026-12-01T13:15:00+01:00",
+ "price_at_creation": 1.4257,
+ "morning_order_status": "ИНВАЛИДИРОВАН 09:00 — TP2 1.42519 взят до исполнения (low 1.42447), ближайший подход 7.0 пипса (1.42670 07:50); H1 body close выше 1.42788 не было",
+ "morning_order_decision": "снять (уже снят по своему правилу TP2-before-fill)",
+ "setup_valid": true,
+ "bias": "short",
+ "order": {
+  "side": "SELL LIMIT",
+  "entry": 1.42676,
+  "sl": 1.4283,
+  "tp1": 1.4251,
+  "tp2": 1.42452,
+  "tp3": 1.42355,
+  "zone_high": 1.42723,
+  "zone_low": 1.42672,
+  "basis": "FVG: near edge H1 bear FVG 1.42672-1.42723 = 50% H1 плеча 1.42894->1.42447, 0.4 пипса над M5 EQH 1.42661/70/72 (shorts mirror)",
+  "risk_pips": 15.4,
+  "expires": "2026-12-01T23:59:00+01:00"
+ },
+ "rr": {
+  "tp1": 1.08,
+  "tp2": 1.45,
+  "tp3": 2.08
+ },
+ "invalidation": {
+  "level": 1.42808,
+  "rule": "TP2 1.42452 взят до исполнения -> снять (TP1 в 6 пипсах от цены — шум); H1 body close выше 1.42808 -> short bias off"
+ },
+ "levels": {
+  "asia_high": 1.42894,
+  "asia_low": 1.42592,
+  "pdh": 1.42917,
+  "pdl": 1.42514,
+  "pwh": 1.43845,
+  "pwl": 1.41901,
+  "eqh": [
+   1.42661,
+   1.4267,
+   1.42672,
+   1.42684
+  ],
+  "eql": [
+   1.42505,
+   1.42518,
+   1.42522
+  ],
+  "d1_range_high": 1.43845,
+  "d1_range_low": 1.39311,
+  "d1_eq": 1.41578,
+  "week_open": 1.42388,
+  "h4_lh": 1.42944,
+  "h1_strong_high": 1.42894,
+  "h1_choch": 1.42664,
+  "h1_bear_fvg": [
+   1.4273,
+   1.42788
+  ],
+  "h1_bear_fvg2": [
+   1.42672,
+   1.42723
+  ],
+  "m5_eql_flip": [
+   1.42735,
+   1.42737
+  ],
+  "d1_fvg": [
+   [
+    1.42944,
+    1.43124,
+    "bear"
+   ],
+   [
+    1.41387,
+    1.41808,
+    "bull"
+   ]
+  ],
+  "london_high": 1.42661,
+  "london_low": 1.42447,
+  "fri_low": 1.4235,
+  "h1_lh": 1.42808,
+  "h4_hl_broken": 1.42519
+ },
+ "swept_since_morning": [
+  "Asia low 1.42592 (08:20)",
+  "PDL/EQL 1.42514/19 (09:00)",
+  "H4 internal HL 1.42519 — H4 BOS down"
+ ],
+ "d1_change": "D1 без изменений: down, цена ~72% range — premium для short; Monday low 1.42514 снят",
+ "h4_context": "H4 (ресемпл) LH 1.42917->1.42894->1.42684, BOS down 09:00 через HL 1.42519 (low 1.42447). H1 down от Strong High 1.42894, LH 1.42808, H1 FVG 1.42672-1.42723 и 1.42730-1.42788 нетронуты. M5: коррекция от 1.42447 (HL 1.42489/1.42505/1.42605, CHoCH up 09:55 через 1.42568), London range 1.42447-1.42661.",
+ "news": [
+  {
+   "time": "2026-12-01T16:00:00+01:00",
+   "country": "USD",
+   "title": "ISM Manufacturing PMI / JOLTS (medium, no red)"
+  }
+ ],
+ "warnings": [
+  "RR к TP1 1.08 < 1:2 (TP3 2.08)",
+  "M5 в бычьей коррекции — вход против M5 до CHoCH down",
+  "ISM/JOLTS 16:00 (medium) может дать спайк в зону",
+  "5 последних закрытых — 4 SL подряд"
+ ]
+}
