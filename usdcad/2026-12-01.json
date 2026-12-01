@@ -1,0 +1,87 @@
+{
+ "date": "2026-12-01",
+ "created_at": "2026-12-01T07:10:00+01:00",
+ "price_at_creation": 1.42636,
+ "setup_valid": true,
+ "bias": "short",
+ "order": {
+  "side": "SELL LIMIT",
+  "entry": 1.4274,
+  "sl": 1.43017,
+  "tp1": 1.42592,
+  "tp2": 1.42519,
+  "tp3": 1.4235,
+  "zone_high": 1.42788,
+  "zone_low": 1.4273,
+  "basis": "FVG: near edge of the untouched H1 bear FVG 1.42730-1.42788 (03:00) = 50% (1.42743) of the H1 down leg 1.42894->1.42592, flip of the Monday M5 EQL 1.42735/37 swept 03:35; after H1 CHoCH down 04:00 through HL 1.42664 (H1 back in the H4/D1 direction)",
+  "risk_pips": 27.7,
+  "expires": "2026-12-01T23:59:00+01:00"
+ },
+ "invalidation": {
+  "level": 1.42788,
+  "rule": "H1 body close above 1.42788 before fill -> cancel; H1 body close above Strong High 1.42894 -> short bias off; TP2 1.42519 traded before fill -> cancel, no chase (TP1 sits 4.4 pips from price, cancel on TP1 would fire on noise - 27.11 lesson)"
+ },
+ "levels": {
+  "asia_high": 1.42894,
+  "asia_low": 1.42592,
+  "pdh": 1.42917,
+  "pdl": 1.4235,
+  "pwh": 1.43845,
+  "pwl": 1.41901,
+  "eqh": [
+   1.42894,
+   1.42904,
+   1.42917
+  ],
+  "eql": [
+   1.42514,
+   1.42519
+  ],
+  "d1_range_high": 1.43845,
+  "d1_range_low": 1.39311,
+  "d1_eq": 1.41578,
+  "week_open": 1.42388,
+  "h4_lh": 1.42944,
+  "h1_strong_high": 1.42894,
+  "h1_choch": 1.42664,
+  "h1_bear_fvg": [
+   1.4273,
+   1.42788
+  ],
+  "h1_bear_fvg2": [
+   1.42672,
+   1.42723
+  ],
+  "m5_eql_flip": [
+   1.42735,
+   1.42737
+  ],
+  "d1_fvg": [
+   [
+    1.42944,
+    1.43124,
+    "bear"
+   ],
+   [
+    1.41387,
+    1.41808,
+    "bull"
+   ]
+  ]
+ },
+ "d1_context": "D1 down since the 23.11 sweep of the 120-day high 1.43845 (CHoCH 24.11, LL 1.41901); Mon corrected to 1.42917 just under the H4 LH 1.42944 / D1 bear FVG 1.42944-1.43124. Price 1.42636 = 73% of 1.39311-1.43845 (EQ 1.41578) - premium for a short. Pools: EQH/PDH 1.42894-1.42917 above, EQL 1.42514/19, PDL/EQL 1.4235, PWL 1.41901 below; D1 bull FVG 1.41387-1.41808 unfilled. Twelve Data weekend bars ignored.",
+ "h4_context": "H4 major down (LH 1.42944 / LL 1.41901), internal up-correction HL 1.42221 -> 1.42519 (Mon GDP low, unbroken) -> HH 1.42917. H4 01:00 bar engulfing down (1.42894 -> close 1.42607). H1: HH 1.42917 / LH 1.42894, CHoCH down 04:00 through HL 1.42664, low 1.42592, untouched H1 bear FVG 1.42730-1.42788 - H1 now agrees with H4/D1.",
+ "news": [
+  {
+   "time": "2026-12-01T16:00:00+01:00",
+   "country": "USD",
+   "title": "ISM Manufacturing PMI / JOLTS (medium, no red)"
+  }
+ ],
+ "warnings": [
+  "RR to TP1 (Asia low 1.42592) 0.53 < 1:2; TP2 EQL 1.42519 0.80R, TP3 PDL 1.42350 1.39R - stop over PDH +10 costs 27.7 pips",
+  "H4 internal HL 1.42519 still unbroken - H4 CHoCH down not confirmed yet",
+  "TP1 sits 4.4 pips under price: London Judas through the Asia low can trade it before a fill - cancel keyed on TP2",
+  "4 of the last 4 closed orders were SL; no red USD/CAD news today, ISM/JOLTS 16:00 medium"
+ ]
+}

@@ -1581,5 +1581,30 @@
   },
   "last_checked": "2026-11-30T13:05:00+01:00",
   "note": "Near edge (bottom) of the untouched M5 bear FVGs 1.42663-1.42703 (03:15/03:20) = OTE 62% (1.42667) of the Asia drop 1.42760->1.42514, 1.3 pips above the M5 EQH 1.42650/1.42660 (shorts mirror). Asia swept PDH 1.42619 into the H4 bear OB 25.11 05:00 (body 1.42758-1.42931) and the H1/H4 EQH 1.42760/62/63, M5 CHoCH down 03:15 through 1.42678 + BOS 05:30 through 1.42526. SL 10 pips over the EQH 1.42763 (beyond the next pool). TP1 Asia low 1.42514, TP2 EQL 1.42339/50 (1.42355), TP3 PDL 1.42221. H4/D1 down, H1 BOS up 02:00 (diverges); D1 72% premium; CAD GDP 14:30, blackout 13:30-14:45. | Midday 13:05: ИСПОЛНЕН 08:35, H1 body close 10:00 above EQH 1.42763 = bias off; closed at market 13:05 1.42827 (SL moved to market), -0.82R."
+ },
+ {
+  "id": "2026-12-01-am",
+  "side": "SELL",
+  "basis": "FVG",
+  "entry": 1.4274,
+  "sl": 1.43017,
+  "tp1": 1.42592,
+  "rr_tp1": 0.53,
+  "zone_high": 1.42788,
+  "zone_low": 1.4273,
+  "price_at_creation": 1.42636,
+  "created_at": "2026-12-01T07:10:00+01:00",
+  "expires": "2026-12-01T23:59:00+01:00",
+  "status": "PENDING",
+  "filled_at": null,
+  "closed_at": null,
+  "result_r": null,
+  "result_pips": null,
+  "closest_approach": 10.4,
+  "ambiguous": false,
+  "adjusted": false,
+  "review": null,
+  "last_checked": "2026-12-01T07:05:00+01:00",
+  "note": "H1 bear FVG near edge 1.42730 / 50% of the 1.42894->1.42592 leg, after H1 CHoCH down 04:00; SL over PDH 1.42917 +10; 10.4 pips from price; RR 0.53."
  }
 ]
