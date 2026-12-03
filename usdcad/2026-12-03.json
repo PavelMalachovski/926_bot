@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-03",
+ "created_at": "2026-12-03T07:20:00+01:00",
+ "price_at_creation": 1.4267,
+ "setup_valid": true,
+ "bias": "short",
+ "order": {
+  "side": "SELL LIMIT",
+  "entry": 1.42775,
+  "sl": 1.42947,
+  "tp1": 1.42415,
+  "tp2": 1.42315,
+  "tp3": 1.42165,
+  "zone_high": 1.42802,
+  "zone_low": 1.42708,
+  "basis": "H1 OB 02.12 01:00 (1.42708-1.42751) под EQH 1.42758/60/66 и PDH 1.42802; H4 premium плеча 1.42847->1.4216 (вход = 90%); вход 1 пип над EQH (sweep)",
+  "risk_pips": 17.2,
+  "expires": "2026-12-03T23:59:00+01:00"
+ },
+ "rr": {"tp1": 2.09, "tp2": 2.67, "tp3": 3.55},
+ "invalidation": {
+  "level": 1.42802,
+  "rule": "H1 body close выше 1.42802 (PDH) до исполнения -> снять; H1 body close выше 1.42847 -> short bias off, план Б long от H1 bull FVG 1.42449-1.42493; H1 body close ниже TP2 1.42315 до исполнения -> снять, не гнаться"
+ },
+ "levels": {
+  "asia_high": 1.42702, "asia_low": 1.42312,
+  "pdh": 1.42802, "pdl": 1.4216,
+  "pwh": 1.43845, "pwl": 1.41901,
+  "eqh": [1.42758, 1.4276, 1.42766], "eql": [],
+  "d1_range_high": 1.43845, "d1_range_low": 1.39311, "d1_eq": 1.41578,
+  "week_open": 1.42458,
+  "h4_strong_high": 1.42847, "h4_lh_d1": 1.42917,
+  "h4_ote": [1.42586, 1.42703],
+  "h1_bull_fvg": [[1.42449, 1.42493], [1.42558, 1.42602], [1.42612, 1.42645]],
+  "h1_choch_up": 1.42639,
+  "d1_bear_fvg": [1.42944, 1.43124]
+ },
+ "d1_context": "D1 down: HH 1.43845 (23.11) -> LL 1.41901 (CHoCH через 1.42228), LH 1.42917 (01.12), 02.12 закрылся 1.42315. Цена 1.4267 = 74% range 1.39311-1.43845 — premium для short. Сверху D1 bear FVG 1.42944-1.43124 нетронут, снизу PWL 1.41901, D1 bull FVG 1.41387-1.41808.",
+ "h4_context": "H4 down: LH 1.42917 -> 1.42847, LL 1.4216 (02.12 13:00). Азия отросла в H4 OTE 62-79% (1.42586-1.42703), high 1.42702. H1 же дал CHoCH вверх (пробит LH 1.42639, затем 1.42679) — H4/H1 расходятся.",
+ "news": [
+  {"time": "2026-12-04 14:30", "country": "USD", "title": "Non-Farm Employment Change / Unemployment Rate / AHE"},
+  {"time": "2026-12-04 14:30", "country": "CAD", "title": "Employment Change / Unemployment Rate"}
+ ],
+ "warnings": [
+  "H4/H1 расходятся: H1 CHoCH up ночью, ордер против H1 (по H4 и D1)",
+  "Сегодня красных USD/CAD нет; завтра 14:30 NFP + CAD jobs — ордер снимается сегодня 23:59"
+ ]
+}
