@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-03",
+ "created_at": "2026-12-03T13:10:00+01:00",
+ "price_at_creation": 1.4276,
+ "morning_order_status": "ИСПОЛНЕН, В РАБОТЕ",
+ "morning_order": {
+  "side": "SELL LIMIT", "entry": 1.42775, "sl": 1.42947, "tp1": 1.42415, "tp2": 1.42315, "tp3": 1.42165,
+  "filled_at": "2026-12-03T09:00:00+01:00", "mae_pips": 5.5, "mfe_pips": 26.6, "mfe_r": 1.55,
+  "floating_pips": 1.5, "floating_r": 0.09,
+  "decision": "оставить как есть",
+  "manual_exit": "закрыть по рынку при H1 body close выше 1.42847 (H4 strong high) или до 04.12 13:30 (блэкаут NFP + CAD jobs 14:30)"
+ },
+ "adjustments": null,
+ "setup_valid": false,
+ "bias": "short",
+ "order": null,
+ "invalidation": {"level": 1.42847, "rule": "H1 body close выше 1.42847 -> закрыть шорт, short bias off"},
+ "levels": {
+  "london_high": 1.4283, "london_low": 1.42509,
+  "asia_high": 1.42702, "asia_low": 1.42312,
+  "pdh": 1.42802, "pdl": 1.4216, "pwh": 1.43845, "pwl": 1.41901,
+  "swept_today": ["EQH 1.42758/60/66", "PDH 1.42802", "Asia high 1.42702", "London low 08:35 1.42591"],
+  "h4_strong_high": 1.42847, "h1_hl": 1.42493,
+  "m5_lh_broken": 1.42733
+ },
+ "h4_context": "H4 (ресемпл) down: LH 1.42847 -> LL 1.4216; свеча 08:00 дала фитиль в 1.4283 под strong high и закрылась 1.42648. H1: Азия-CHoCH вверх, HL 1.42493 не пробит; Лондон снял EQH/PDH и упал до 1.42509, M5 CHoCH вверх 12:35, цена снова у входа.",
+ "news": [
+  {"time": "2026-12-04 14:30", "country": "USD", "title": "Non-Farm Employment Change / Unemployment Rate / AHE"},
+  {"time": "2026-12-04 14:30", "country": "CAD", "title": "Employment Change / Unemployment Rate"}
+ ],
+ "warnings": [
+  "M5 CHoCH вверх 12:35 против позиции, цена вернулась к entry",
+  "Новый ордер не выдаётся: утренний шорт в работе, второй вход в ту же зону удвоил бы риск",
+  "Позицию закрыть до NFP 04.12 14:30 (блэкаут с 13:30)"
+ ]
+}

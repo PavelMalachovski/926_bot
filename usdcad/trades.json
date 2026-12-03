@@ -1704,15 +1704,16 @@
   "price_at_creation": 1.4267,
   "created_at": "2026-12-03T07:20:00+01:00",
   "expires": "2026-12-03T23:59:00+01:00",
-  "status": "PENDING",
-  "filled_at": null,
+  "status": "OPEN",
+  "filled_at": "2026-12-03T09:00:00+01:00",
   "closed_at": null,
   "result_r": null,
   "result_pips": null,
-  "closest_approach": 10.5,
+  "closest_approach": 0.0,
   "ambiguous": false,
   "adjusted": false,
   "review": null,
-  "last_checked": "2026-12-03T07:05:00+01:00"
+  "last_checked": "2026-12-03T13:05:00+01:00",
+  "note": "H1 OB 02.12 01:00 1.42708-1.42751 under the EQH 1.42758/60/66 + PDH 1.42802, entry 1 pip over the EQH, SL 10 over the H4 strong high 1.42847, H4/D1 down, H1 diverged (CHoCH up in Asia), RR 2.09. | Midday 13:05: FILLED 09:00 on the London Judas through EQH + PDH (high 1.42830, 1.7 pips under the H4 strong high, MAE 5.5 pips), M5 BOS down to 1.42509 at 11:00 (MFE 26.6 pips = 1.55R, TP1 1.42415 missed by 9.4), then an M5 CHoCH up (1.42733 broken 12:35) back to 1.42763 - floating +0.1R. Kept as is: SL 1.42947, TP1 1.42415; close at market on an H1 body close above 1.42847 or before NFP 04.12 13:30."
  }
 ]
