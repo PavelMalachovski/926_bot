@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-04",
+ "created_at": "2026-12-04T07:20:00+01:00",
+ "price_at_creation": 1.42693,
+ "setup_valid": true,
+ "bias": "short",
+ "order": {
+  "side": "SELL LIMIT",
+  "entry": 1.4286,
+  "sl": 1.43045,
+  "tp1": 1.4252,
+  "tp2": 1.4231,
+  "tp3": 1.4217,
+  "zone_high": 1.42944,
+  "zone_low": 1.42847,
+  "basis": "Sweep H1 triple EQH 1.42804/07/30 + PDH 1.4283 + H4 strong high 1.42847 в H4/D1 supply 1.42847-1.42944 (D1 LH 1.42917, H4 swing high 1.42944); вход 3 пипса над EQH",
+  "risk_pips": 18.5,
+  "expires": "2026-12-04T13:30:00+01:00"
+ },
+ "rr": {
+  "tp1": 1.84,
+  "tp2": 3.0,
+  "tp3": 3.76
+ },
+ "invalidation": {
+  "level": 1.42944,
+  "rule": "H1 body close выше 1.42944 или H4 (09:00/13:00) body close выше 1.42847 до исполнения -> снять, short bias off; H1 body close ниже TP2 1.42310 до исполнения -> снять, не гнаться; не исполнен к 13:30 -> снять (блэкаут NFP)"
+ },
+ "levels": {
+  "asia_high": 1.42807,
+  "asia_low": 1.42593,
+  "pdh": 1.4283,
+  "pdl": 1.42297,
+  "pwh": 1.43845,
+  "pwl": 1.41901,
+  "eqh": [
+   1.42804,
+   1.42807,
+   1.4283
+  ],
+  "eql": [
+   1.42509,
+   1.42516
+  ],
+  "d1_range_high": 1.43845,
+  "d1_range_low": 1.39311,
+  "d1_eq": 1.41578,
+  "week_open": 1.42458,
+  "h4_strong_high": 1.42847,
+  "d1_lh": 1.42917,
+  "h4_high": 1.42944,
+  "d1_bear_fvg": [
+   1.42944,
+   1.43124
+  ],
+  "h1_bull_fvg": [
+   1.42449,
+   1.42493
+  ],
+  "h4_ote": [
+   1.42586,
+   1.42703
+  ]
+ },
+ "d1_context": "D1: HH 1.43845 (23.11) -> LL 1.41901 (25.11), LH 1.42917 (01.12), с тех пор inside 1.4216-1.42917. Цена 1.42693 = 74.6% range 1.39311-1.43845 (premium, шорт по PD ок). Над ценой незакрытый D1 bear FVG 1.42944-1.43124, sell-side пулы PDL 1.42297 / 1.4216 / PWL 1.41901.",
+ "h4_context": "H4 down: LH 1.42847 -> LL 1.4216, откат в OTE 62-79% (1.42586-1.42703) и выше - до 1.4283 (98%), strong high 1.42847 не пробит. H1 up/range: HL 1.42306 -> HH 1.4283, тройной EQH 1.42804/07/30 и EQL 1.42509/16 - сутки в коридоре 32 пипса перед NFP. M5 down с 02:00 (LH 1.42764 -> LL 1.42593 -> LH 1.42755).",
+ "news": [
+  {
+   "time": "2026-12-04 14:30",
+   "country": "USD",
+   "title": "Non-Farm Employment Change / Unemployment Rate / Average Hourly Earnings"
+  },
+  {
+   "time": "2026-12-04 14:30",
+   "country": "CAD",
+   "title": "Employment Change / Unemployment Rate"
+  }
+ ],
+ "open_position": {
+  "id": "2026-12-03-am",
+  "side": "SELL",
+  "entry": 1.42775,
+  "sl": 1.42947,
+  "tp1": 1.42415,
+  "floating_pips": 8.0,
+  "floating_r": 0.47,
+  "action": "закрыть по рынку до 13:30 (блэкаут NFP)"
+ },
+ "warnings": [
+  "RR к TP1 1.84 < 1:2",
+  "H4 down / H1 up - расхождение; вход только на sweep EQH",
+  "NFP + CAD jobs 14:30: ордер снять в 13:30, блэкаут 13:30-14:45",
+  "Шорт 03.12 ещё открыт: его SL 1.42947 внутри риска нового ордера - при заполнении суммарный риск до 2R"
+ ]
+}
