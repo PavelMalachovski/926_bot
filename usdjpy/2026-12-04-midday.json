@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-04",
+ "mode": "ДЕНЬ",
+ "created_at": "2026-12-04T13:05:00+01:00",
+ "price_at_creation": 161.07,
+ "morning_order_status": "ИСПОЛНЕН, В РАБОТЕ",
+ "morning_order": {
+  "id": "2026-12-04-am",
+  "side": "SELL LIMIT",
+  "entry": 160.959,
+  "sl": 161.236,
+  "tp1": 160.663,
+  "tp2": 160.544,
+  "tp3": 160.256,
+  "filled_at": "2026-12-04T09:00:00+01:00",
+  "floating_pips": -11.1,
+  "floating_r": -0.4,
+  "mae_pips": 21.3,
+  "mfe_pips": 0.0
+ },
+ "adjustments": "оставить как есть: SL 161.236, TP1 160.663, TP2 160.544, TP3 160.256. Основание: H1 body close > 161.093 не было (макс 161.087), 12:10 sweep Asia high 161.136 до 161.172 с возвратом под него, пулы TP не сняты; позиция в минусе — фиксации до NFP не делаем.",
+ "setup_valid": false,
+ "bias": "short",
+ "order": null,
+ "no_new_order_reason": "позиция SELL уже открыта (дубль риска); NFP 14:30, блэкаут 13:30–14:45",
+ "invalidation": {
+  "level": 161.236,
+  "rule": "SL 161.236; H1 body close > 161.236 после NFP = H4 BOS↑, сетап мёртв. M5 close < 160.985 = M5 CHoCH↓ в пользу позиции."
+ },
+ "levels": {
+  "london_high": 161.172,
+  "london_low": 160.809,
+  "asia_high": 161.136,
+  "asia_low": 160.67,
+  "pdh": 161.045,
+  "pdl": 160.192,
+  "m5_hl": 160.985,
+  "h4_lh_swept": 161.136,
+  "d1_hh": 161.481,
+  "taken_since_morning": [
+   "asia_high 161.136",
+   "pdh 161.045",
+   "m5_lh 160.887"
+  ]
+ },
+ "h4_context": "H4 (ресемпл) 09:00 бар: 160.920–161.172, close 161.069 < LH 161.136 — sweep, не BOS; H4 bear структура (LL 160.192) формально держится.",
+ "h1_context": "H1 bull: HL 160.663 цел, HH 161.172 фитилём; closes 161.052–161.087 в верхней части OB 160.935–161.093 — давление вверх, без пробоя.",
+ "m5_context": "M5 bull с 08:20 (BOS↑ 160.887, HL 160.985 11:35); 12:10 sweep Asia high + London high 161.172 и откат до 161.012; CHoCH↓ только close < 160.985.",
+ "d1_change": "D1 без изменений: внутри range 158.418–161.481, premium ~86%.",
+ "news": [
+  {
+   "time": "2026-12-04T14:30:00+01:00",
+   "country": "USD",
+   "title": "Non-Farm Employment Change (92K / 165K)"
+  },
+  {
+   "time": "2026-12-04T14:30:00+01:00",
+   "country": "USD",
+   "title": "Unemployment Rate (4.1%)"
+  },
+  {
+   "time": "2026-12-04T14:30:00+01:00",
+   "country": "USD",
+   "title": "Average Hourly Earnings m/m (0.3%)"
+  }
+ ],
+ "warnings": [
+  "NFP 14:30: позиция держится через релиз, SL в 16.6 п от цены — возможен слип",
+  "Против D1 premium-тренда и H1 HH 161.172"
+ ],
+ "stats_line": "📊 USDJPY: ордеров 48 | исполнено 33 | TP 14 | SL 15 | BE 3 | WR 48.3% | ΣR +3.95 | Σ +156.6 пипсов"
+}
