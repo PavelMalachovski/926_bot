@@ -1778,16 +1778,43 @@
   "price_at_creation": 1.42292,
   "created_at": "2026-12-07T07:20:00+01:00",
   "expires": "2026-12-07T23:59:00+01:00",
+  "status": "INVALIDATED",
+  "filled_at": null,
+  "closed_at": null,
+  "result_r": null,
+  "result_pips": null,
+  "closest_approach": 9.1,
+  "ambiguous": false,
+  "adjusted": false,
+  "review": {
+   "cause": "NO_PULLBACK",
+   "note": "SELL 1.42410 2.7 pips above the Asia EQH 1.42362-83 (11.8 pips from price): London went straight for the sell-side - the bounce capped at 1.42319 (08:45, 9.1 pips short, 23% of path) under the pre-London M5 OB, TP1 1.42195 traded 09:00 before a fill and London reached 1.41986 (TP2 1.41960 missed by 2.6). H1 CHoCH down through the H1 HL 1.42190; direction right, 0R. 19th NO_PULLBACK: the Asia high was not the pool London needed to sweep on a Monday after NFP."
+  },
+  "last_checked": "2026-12-07T13:05:00+01:00",
+  "note": "Нижний край незаполненной части H1 bear FVG после NFP (1.42383–1.42752), 2.7 п над Asia M5 EQH 1.42362/71/72/83 (Judas-sweep), ≈50% NFP-плеча 1.43038→1.41809 (1.42424). SL 9 п над старым EQL 1.42509/16 (перевёрнут в сопротивление). TP1 Asia low 1.42190, TP2 H1 HL 1.41951, TP3 PDL/PWL 1.41809. D1/H4 down, H1 — коррекция вверх (HL 1.41951/1.42190, HH 1.42383) — расхождение; RR TP1 1.10; красных новостей нет."
+ },
+ {
+  "id": "2026-12-07-pm",
+  "side": "SELL",
+  "basis": "FVG",
+  "entry": 1.42225,
+  "sl": 1.4242,
+  "tp1": 1.4199,
+  "rr_tp1": 1.21,
+  "zone_high": 1.42319,
+  "zone_low": 1.42203,
+  "price_at_creation": 1.42146,
+  "created_at": "2026-12-07T13:15:00+01:00",
+  "expires": "2026-12-07T23:59:00+01:00",
   "status": "PENDING",
   "filled_at": null,
   "closed_at": null,
   "result_r": null,
   "result_pips": null,
-  "closest_approach": 11.8,
+  "closest_approach": 7.9,
   "ambiguous": false,
   "adjusted": false,
   "review": null,
-  "last_checked": "2026-12-07T07:05:00+01:00",
-  "note": "Нижний край незаполненной части H1 bear FVG после NFP (1.42383–1.42752), 2.7 п над Asia M5 EQH 1.42362/71/72/83 (Judas-sweep), ≈50% NFP-плеча 1.43038→1.41809 (1.42424). SL 9 п над старым EQL 1.42509/16 (перевёрнут в сопротивление). TP1 Asia low 1.42190, TP2 H1 HL 1.41951, TP3 PDL/PWL 1.41809. D1/H4 down, H1 — коррекция вверх (HL 1.41951/1.42190, HH 1.42383) — расхождение; RR TP1 1.10; красных новостей нет."
+  "last_checked": "2026-12-07T13:05:00+01:00"
  }
 ]
