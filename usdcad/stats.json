@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-08T07:20:00+01:00",
- "orders": 60,
- "filled": 34,
- "tp": 10,
+ "updated_at": "2026-12-08T13:15:00+01:00",
+ "orders": 61,
+ "filled": 35,
+ "tp": 11,
  "sl": 19,
  "be": 5,
  "open": 0,
@@ -10,26 +10,26 @@
  "expired": 9,
  "invalidated": 16,
  "unknown": 0,
- "winrate": 34.5,
- "fill_rate": 57.6,
- "total_r": -4.97,
- "avg_r": -0.15,
- "total_pips": -91.3,
+ "winrate": 36.7,
+ "fill_rate": 58.3,
+ "total_r": -4.03,
+ "avg_r": -0.12,
+ "total_pips": -74.3,
  "am": {
   "orders": 36,
-  "filled": 23,
-  "tp": 5,
+  "filled": 24,
+  "tp": 6,
   "sl": 13,
-  "total_r": -5.41
+  "total_r": -4.47
  },
  "pm": {
-  "orders": 24,
+  "orders": 25,
   "filled": 11,
   "tp": 5,
   "sl": 6,
   "total_r": 0.44
  },
- "last10": "TTSSSSTSBS",
+ "last10": "TSSSSTSBST",
  "review": {
   "sl_causes": {
    "AGAINST_HTF": 7,
@@ -48,6 +48,7 @@
   "fill_note": "fill_rate 57.9% over 57 non-pending orders: 28 of the misses NO_PULLBACK/DEEP_ENTRY; in the last 3 shorts (27.11, 01.12 pm, 02.12 am) the pullback capped at the H1/M5 FVG near edge/top 1-6 pips short. Proposal: shorts at the near edge of the first H1/M5 bear FVG above price, never at OTE/EQH beyond it.",
   "proposal_0712": "WR 35.7% при avg_r −0.12 (28 TP+SL): TP1 систематически недобирается на ~10 п при MFE 1.2–1.6R (03.12, 04.12) — правило: частичная фиксация 50% на 1.2R и SL в BE, вместо TP1 на далёком пуле.",
   "proposal_0712_pm": "Shorts after an NFP-week Monday Judas down: the entry belongs 1-2 pips above the first M5 EQH of the London retrace (07.12 pm: 1.42225 over EQH 1.42203/14), not above the Asia high - 19 NO_PULLBACK of 29 misses had entries 10+ pips from price beyond an already irrelevant pool.",
-  "proposal_0812": "WR 34.5% / avg_r -0.15 (29 TP+SL): 7 of 19 SL are AGAINST_HTF, the latest (07.12 pm) a short at 27.7% of the D1 NFP range - rule: no order against the side of the local D1 range it sits in (short only above 50%, long only below 50%) unless H4 has printed a BOS, not just a CHoCH, in the trade's direction."
+  "proposal_0812": "WR 34.5% / avg_r -0.15 (29 TP+SL): 7 of 19 SL are AGAINST_HTF, the latest (07.12 pm) a short at 27.7% of the D1 NFP range - rule: no order against the side of the local D1 range it sits in (short only above 50%, long only below 50%) unless H4 has printed a BOS, not just a CHoCH, in the trade's direction.",
+  "proposal_0812_pm": "WR 36.7% / avg_r -0.12: 08.12 am BUY 1.42530 paid TP1 1.42700 by 1.0 pip (high 1.42710 vs Asia EQH 1.42712) - the 03.12/04.12 TPs missed by ~10 pips at the same pools. Rule: TP1 = the pool minus 2 pips (inside the EQH/EQL, not at it), RR computed on that price."
  }
 }
