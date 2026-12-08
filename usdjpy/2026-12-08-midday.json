@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-08",
+ "mode": "ДЕНЬ",
+ "created_at": "2026-12-08T13:05:00+01:00",
+ "price_at_creation": 160.671,
+ "morning_order_status": "ИСПОЛНЕН, В РАБОТЕ",
+ "morning_order": {
+  "id": "2026-12-08-am", "side": "BUY LIMIT", "entry": 160.510, "sl_initial": 160.276, "sl": 160.510,
+  "tp1": 160.767, "tp2": 160.980, "tp3": 161.172,
+  "filled_at": "2026-12-08T07:20:00+01:00", "floating_pips": 16.1, "floating_r": 0.69, "floating_usd_1lot": 100,
+  "mae_pips": 13.5, "mfe_pips": 16.2
+ },
+ "morning_order_action": "SL 160.276 → 160.510 (BE): M5 BOS↑ 12:50 над 160.611 и Asia high 160.636, protected low 160.527 (12:00). TP1 160.767 / TP2 160.980 / TP3 161.172 без изменений — пулы не сняты. Частичной фиксации нет: красных USD/JPY до конца дня нет.",
+ "setup_valid": false,
+ "bias": "long",
+ "order": null,
+ "new_order_note": "Новый ордер не выдан: позиция открыта в ту же сторону (BUY), второй лимит = дубль риска.",
+ "invalidation": {"level": 160.527, "rule": "M5 body close < 160.527 (protected low) → структура M5 сломана, BE-стоп 160.510 сработает почти сразу; H1 body close < 160.375 (London low) → лонг-идея дня мертва."},
+ "levels": {"london_high": 160.672, "london_low": 160.375, "asia_high": 160.636, "asia_low": 160.143,
+            "pdh": 160.980, "pdl": 160.232, "pwh": 161.481, "pwl": 159.387, "eqh": 160.931,
+            "mon_london_high": 160.767, "protected_low_m5": 160.527,
+            "taken_since_morning": ["asia_high 160.636 (12:50)", "m5_lh_mon 160.655 (12:50)", "strong_low_m5 160.376 проколот 0.1 п (08:30)"]},
+ "h4_context": "H4 (ресемпл): LH 161.172 → LL 160.143 (01:00); H1 12:00 закрылся 160.671 над верхом H4 bear FVG 160.480–160.657 — FVG пройден. H4 BOS↑ только над 160.980 (PDH).",
+ "h1_context": "H1 bull: sweep 160.143 → CHoCH↑ 160.480 (05:00) → HL 160.375 (08:00, London judas) → BOS↑ 160.636 (12:00 close 160.671). Bull FVG 160.471–160.517 отработал как вход.",
+ "m5_context": "M5: Лондон 160.375–160.672; judas вниз 08:30 под Strong Low 160.376 (0.1 п) → HL 160.467 (09:10) → HL 160.527 (12:00) → BOS↑ 12:50 над Asia high 160.636. Следующий buy-side: 160.767 (London high пн).",
+ "news": [],
+ "news_week": [{"time": "2026-12-09T20:00:00+01:00", "country": "USD", "title": "FOMC Rate Decision / SEP / Press 20:30"},
+               {"time": "2026-12-10T14:30:00+01:00", "country": "USD", "title": "CPI / Core CPI"}],
+ "warnings": ["BE-стоп 160.510 в 1.7 п под protected low 160.527 — NY-judas может снять его фитилём",
+              "TP1 160.767 RR 1.10 < 1:2 (Ф1 v2.2 проходит)",
+              "Позицию не держать через FOMC 09.12 20:00 — срок ордера 23:59 сегодня"],
+ "stats_line": "📊 USDJPY: ордеров 51 | исполнено 35 | TP 15 | SL 16 | BE 3 | WR 48.4% | ΣR +4.02 | Σ +166.1 пипсов"
+}
