@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-08T08:12:00+01:00",
- "orders": 81,
- "filled": 51,
- "tp": 23,
+ "updated_at": "2026-12-08T14:10:00+01:00",
+ "orders": 82,
+ "filled": 52,
+ "tp": 24,
  "sl": 19,
  "be": 9,
  "open": 0,
@@ -10,20 +10,20 @@
  "expired": 28,
  "invalidated": 1,
  "unknown": 0,
- "winrate": 54.8,
- "fill_rate": 63.8,
- "total_r": 15.26,
- "avg_r": 0.3,
- "total_usd": 268.06,
+ "winrate": 55.8,
+ "fill_rate": 64.2,
+ "total_r": 16.35,
+ "avg_r": 0.31,
+ "total_usd": 288.16,
  "am": {
   "orders": 45,
-  "filled": 30,
-  "tp": 14,
+  "filled": 31,
+  "tp": 15,
   "sl": 8,
-  "total_r": 12.47
+  "total_r": 13.56
  },
  "pm": {
-  "orders": 36,
+  "orders": 37,
   "filled": 21,
   "tp": 9,
   "sl": 11,
@@ -47,9 +47,9 @@
   "total_usd": 0
  },
  "v3": {
-  "orders": 44,
-  "filled": 31,
-  "tp": 15,
+  "orders": 45,
+  "filled": 32,
+  "tp": 16,
   "sl": 11,
   "be": 5,
   "open": 0,
@@ -57,12 +57,12 @@
   "expired": 12,
   "invalidated": 0,
   "unknown": 0,
-  "winrate": 57.7,
-  "fill_rate": 72.1,
-  "total_r": 6.96,
-  "avg_r": 0.22,
-  "total_usd": 127.32
+  "winrate": 59.3,
+  "fill_rate": 72.7,
+  "total_r": 8.05,
+  "avg_r": 0.25,
+  "total_usd": 147.42
  },
- "last10": "STSTSTTSTB",
- "review": "б) WR 54.8% (23TP/19SL) < 65% при 42 закрытых, avg_r +0.30, ΣR +15.26 — система в плюсе. В этом ране: 07-am BUY → BE (L2 15:25, L1 15:30; M5 BOS↑ 16:35 с protected low 1452.40 > L2 → SL в BE 1445.75; max 1485.15, TP1 1518.35 не взят; BE задет 17:50; исходный SL 1411.83 не задет, min 1423.80) — 0R. Причины SL: AGAINST_HTF 9, ZONE_FAILED 8, STOP_HUNT 2. Хуже: BUY 3TP/8SL/1BE (−3.99R) против SELL 20TP/11SL/8BE (+19.25R, WR 64.5%); pm +2.79R против am +12.47R. v3: 15TP/11SL/5BE, WR 57.7%, ΣR +6.96; только L2 — 7TP/0SL/1BE (+4.32R), L1+L2 — 7TP/11SL/3BE (+0.89R). Правка (предложение): П15 — пока D1 LH/LL BUY LIMIT не давать (WR 64.5% вместо 54.8%, ΣR +19.25 вместо +15.26); 08-am — BUY против D1 LH/LL, П15 его бы запретил. П14, П12, П10, П8, П11 — в силе. в) fill 63.8% (51/80) < 65%; v3 72.1% (31/43) — цель v3 по fill держится. EXPIRED 28: NO_PULLBACK 13, DEEP_ENTRY 12, NEWS 2, UNCLEAR 1; средний closest_approach 9.12$ (v3 7.27$). Правка П13 (L2 = L1±10 вместо ±8) — в силе; П9 — в силе."
+ "last10": "TSTSTTSTBT",
+ "review": "б) WR 55.8% (24TP/19SL) < 65% при 43 закрытых, avg_r +0.31, ΣR +16.35 — система в плюсе. В этом ране: 08-am BUY → TP (L2 08:15, L1 08:20 на Judas↓ Лондона до 1433.00; BE после M5 BOS↑ 10:20 устоял с запасом 1.38$; TP1 Asia high 1457.38 — M5 12:10) +1.09R / +20.10$. Причины SL: AGAINST_HTF 9, ZONE_FAILED 8, STOP_HUNT 2. Хуже: BUY 4TP/8SL/1BE (−2.90R) против SELL 20TP/11SL/8BE (+19.25R, WR 64.5%); pm хуже am. Basis: голый FVG (до v3) 4TP/6SL/1BE +0.65R и FVG∩OTE 2TP/3SL +0.56R против OB 7TP/3SL/4BE +7.02R и OTE∩OB 8TP/5SL/4BE +4.62R. v3: только L2 — 7TP/0SL/1BE (+4.32R), L1+L2 — 8TP/11SL/3BE (+1.98R). Правка (предложение): П15 — пока D1 LH/LL BUY LIMIT не давать (WR 64.5% вместо 55.8%, ΣR +19.25 вместо +16.35); честно: 08-am BUY против D1 дал +1.09R, П15 его бы срезал. П14, П12, П10, П8, П11 — в силе. в) fill 64.2% (52/81) < 65%; v3 72.7% (32/44) — цель v3 по fill держится. EXPIRED 28: NO_PULLBACK 13, DEEP_ENTRY 12, NEWS 2, UNCLEAR 1; средний closest_approach 9.12$ (v3 7.27$). Правка П13 (L2 = L1±10 вместо ±8) — в силе; П9 — в силе."
 }
