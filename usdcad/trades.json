@@ -1884,16 +1884,44 @@
   "price_at_creation": 1.42447,
   "created_at": "2026-12-09T07:08:00+01:00",
   "expires": "2026-12-09T23:59:00+01:00",
+  "status": "INVALIDATED",
+  "filled_at": null,
+  "closed_at": "2026-12-09T11:00:00+01:00",
+  "result_r": null,
+  "result_pips": null,
+  "closest_approach": 6.7,
+  "ambiguous": false,
+  "adjusted": false,
+  "review": {
+   "cause": "NO_PULLBACK",
+   "note": "BUY 1.42352 9.5 pips под ценой: откат дошёл лишь до 1.42419 (07:15, 6.7 pips, 29% пути) - удержал M5/Asia HL 1.42399-1.42419; TP1 1.4255 взят в 08:05 (high 1.42562) до исполнения, затем H1 10:00 body close 1.42580 над Asia high 1.42557 (BOS H1 вверх, реальный разворот H1, а не слабая зона) -> снят по правилу плана. Цена ушла до 1.42647, entry так и не задет."
+  },
+  "last_checked": "2026-12-09T13:00:00+01:00",
+  "note": "H4/H1 bull FVG 1.42273/95-1.42370 (07.12 16:00, top tagged by Asia low 1.42367) + OTE 62% 1.42297 of H1 leg 1.41986->1.42804; entry 1.5 pip under the Asia M5 EQL 1.42367/69 (London Judas target). SL 10 pips under the H1 lows 1.42259/89 (next sell-side pool). H4 up (BOS 1.42804), H1 down (CHoCH 17:00 08.12), D1 LH/LL; entry at 44% of D1 range 1.41809-1.43038. Pull at 14:45 before BoC 15:45 / FOMC 20:00."
+ },
+ {
+  "id": "2026-12-09-pm",
+  "side": "BUY",
+  "basis": "OTE",
+  "entry": 1.42475,
+  "sl": 1.42347,
+  "tp1": 1.42647,
+  "rr_tp1": 1.34,
+  "zone_high": 1.4252,
+  "zone_low": 1.42447,
+  "price_at_creation": 1.42518,
+  "created_at": "2026-12-09T13:10:00+01:00",
+  "expires": "2026-12-09T23:59:00+01:00",
   "status": "PENDING",
   "filled_at": null,
   "closed_at": null,
   "result_r": null,
   "result_pips": null,
-  "closest_approach": 9.5,
+  "closest_approach": 2.1,
   "ambiguous": false,
   "adjusted": false,
   "review": null,
-  "last_checked": "2026-12-09T07:05:00+01:00",
-  "note": "H4/H1 bull FVG 1.42273/95-1.42370 (07.12 16:00, top tagged by Asia low 1.42367) + OTE 62% 1.42297 of H1 leg 1.41986->1.42804; entry 1.5 pip under the Asia M5 EQL 1.42367/69 (London Judas target). SL 10 pips under the H1 lows 1.42259/89 (next sell-side pool). H4 up (BOS 1.42804), H1 down (CHoCH 17:00 08.12), D1 LH/LL; entry at 44% of D1 range 1.41809-1.43038. Pull at 14:45 before BoC 15:45 / FOMC 20:00."
+  "last_checked": "2026-12-09T13:00:00+01:00",
+  "note": "OTE 62% 1.42473 H1-плеча 1.42367->1.42647 (BOS H1 10:00 над 1.42557) + H1 OB 08:00 (тело 1.42464-1.42520, фитиль 1.42447 = London Judas low) + M5 bull FVG 07:35 1.42470-1.42495. SL 10 pips под London low 1.42447. Снять в 14:45 (блэкаут BoC 15:45)."
  }
 ]
