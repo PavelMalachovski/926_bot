@@ -1940,16 +1940,45 @@
   "price_at_creation": 1.42958,
   "created_at": "2026-12-10T07:15:00+01:00",
   "expires": "2026-12-10T23:59:00+01:00",
+  "status": "INVALIDATED",
+  "filled_at": null,
+  "closed_at": "2026-12-10T09:00:00+01:00",
+  "result_r": null,
+  "result_pips": null,
+  "closest_approach": 4.7,
+  "ambiguous": false,
+  "adjusted": false,
+  "review": {
+   "cause": "NO_PULLBACK",
+   "note": "BUY 1.42856 10.2 pips под ценой: откат лишь до 1.42903 (08:00, 4.7 pips, 54% пути) - удержал H1 OB 07:00 (тело 1.42912-1.42984), Asia EQL 1.42870 так и не снят; TP1 1.43040 взят 08:25 до исполнения, H1 08:00 body close 1.43118 над Asia high 1.43061 -> снят по правилу. Реальное продолжение H1 вверх (BOS над H1 LH 1.43328 в 09:10, high 1.43400, TP2 1.43310 тоже взят) - не слабая зона, а мелкий откат (22-й NO_PULLBACK)."
+  },
+  "last_checked": "2026-12-10T13:00:00+01:00",
+  "note": "1.4 pips под M5/H1 EQL 1.42870/71 (Asia low) - пул, который Лондон должен снять; SL 10 pips под H1 low 1.42783 (верх H4 FVG). H4/H1 вверх, D1 upthrust над PWH. Снять в 13:30 (CPI 14:30)."
+ },
+ {
+  "id": "2026-12-10-pm",
+  "side": "BUY",
+  "basis": "OB",
+  "entry": 1.4302,
+  "sl": 1.42803,
+  "tp1": 1.43398,
+  "rr_tp1": 1.74,
+  "zone_high": 1.4307,
+  "zone_low": 1.43007,
+  "price_at_creation": 1.43108,
+  "created_at": "2026-12-10T13:15:00+01:00",
+  "expires": "2026-12-10T23:59:00+01:00",
   "status": "PENDING",
   "filled_at": null,
   "closed_at": null,
   "result_r": null,
   "result_pips": null,
-  "closest_approach": 10.2,
+  "closest_approach": 8.8,
   "ambiguous": false,
   "adjusted": false,
   "review": null,
-  "last_checked": "2026-12-10T07:05:00+01:00",
-  "note": "1.4 pips под M5/H1 EQL 1.42870/71 (Asia low) - пул, который Лондон должен снять; SL 10 pips под H1 low 1.42783 (верх H4 FVG). H4/H1 вверх, D1 upthrust над PWH. Снять в 13:30 (CPI 14:30)."
+  "last_checked": "2026-12-10T13:00:00+01:00",
+  "active_from": "2026-12-10T14:45:00+01:00",
+  "note": "M5 OB 08:45 (тело 1.43017-1.43040) + флип Asia EQH 1.43058/61 и PWH 1.43038 + OTE 79% 1.43007 плеча 1.42903->1.43400. SL 10 pips под Strong Low 1.42903 (под ним Asia EQL 1.42870). Ставить только после блэкаута CPI (14:45); TP1 = London high 1.43400 - 2 pips. Исполнения до 14:45 не считать."
  }
 ]

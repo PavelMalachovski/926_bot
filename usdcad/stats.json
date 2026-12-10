@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-10T07:15:00+01:00",
- "orders": 64,
+ "updated_at": "2026-12-10T13:15:00+01:00",
+ "orders": 65,
  "filled": 36,
  "tp": 11,
  "sl": 20,
@@ -8,10 +8,10 @@
  "open": 0,
  "pending": 1,
  "expired": 9,
- "invalidated": 18,
+ "invalidated": 19,
  "unknown": 0,
  "winrate": 35.5,
- "fill_rate": 57.1,
+ "fill_rate": 56.2,
  "total_r": -5.03,
  "avg_r": -0.14,
  "total_pips": -87.1,
@@ -23,7 +23,7 @@
   "total_r": -4.47
  },
  "pm": {
-  "orders": 26,
+  "orders": 27,
   "filled": 12,
   "tp": 5,
   "sl": 7,
@@ -52,6 +52,7 @@
   "proposal_0812_pm": "WR 36.7% / avg_r -0.12: 08.12 am BUY 1.42530 paid TP1 1.42700 by 1.0 pip (high 1.42710 vs Asia EQH 1.42712) - the 03.12/04.12 TPs missed by ~10 pips at the same pools. Rule: TP1 = the pool minus 2 pips (inside the EQH/EQL, not at it), RR computed on that price.",
   "proposal_0912": "WR 36.7% / avg_r -0.12 (30 TP+SL): the pm re-entry into the SAME zone the am order already paid from lost (08.12: am OB +0.94R, pm OB in the same zone would have been -1R after an H1 CHoCH down). Rule: no pm limit into a zone that already produced the am fill/TP; the next order needs a fresh sweep + M5 CHoCH.",
   "proposal_0912_pm": "WR 36.7% / avg_r -0.12, fill_rate 56.5%: NO_PULLBACK 21 из 31 недошедших; 09.12 am - BUY 9.5 pips под ценой в H4 FVG, откат 2.8 pips (29% пути), удержал M5 HL Азии 1.42419. Правило: утренний long-лимит не глубже последнего M5 HL Азии + 2 pips (здесь ~1.42421), глубже - только после sweep + M5 CHoCH в Лондоне.",
-  "proposal_1012": "WR 35.5% / avg_r -0.14 (31 TP+SL): в день центробанка (BoC/FOMC/ECB) лимит снимать за 2 ч до релиза, а не за 1 ч - 09.12 pm исполнен 13:55 и выбит 14:10 предновостным сливом 23 pips за SL, хотя сам релиз дал TP1."
+  "proposal_1012": "WR 35.5% / avg_r -0.14 (31 TP+SL): в день центробанка (BoC/FOMC/ECB) лимит снимать за 2 ч до релиза, а не за 1 ч - 09.12 pm исполнен 13:55 и выбит 14:10 предновостным сливом 23 pips за SL, хотя сам релиз дал TP1.",
+  "proposal_1012_pm": "WR 35.5% / avg_r -0.14, NO_PULLBACK 22 из 33 недошедших: 10.12 am BUY 1.42856 под Asia EQL недобрал 4.7 pips (54% пути) - Лондон развернулся от H1 OB 07:00 над EQL, не снимая его. Правило: если над EQL Азии стоит незатронутый H1 OB, entry = верх тела этого OB (здесь 1.42984, RR к TP1 ~2.6 при том же SL), а не под EQL."
  }
 }
