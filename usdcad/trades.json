@@ -1997,16 +1997,44 @@
   "price_at_creation": 1.44066,
   "created_at": "2026-12-11T07:10:00+01:00",
   "expires": "2026-12-11T23:59:00+01:00",
+  "status": "SL",
+  "filled_at": "2026-12-11T08:30:00+01:00",
+  "closed_at": "2026-12-11T08:40:00+01:00",
+  "result_r": -1.0,
+  "result_pips": -20.0,
+  "closest_approach": 0.0,
+  "ambiguous": false,
+  "adjusted": false,
+  "review": {
+   "cause": "AGAINST_HTF",
+   "note": "BUY 1.43920 (OTE под Asia low) на 90.6% D1-диапазона исполнен 08:30 на открытии Лондона, SL 1.43720 выбит через 10 минут (08:40, low ровно 1.43720); H1 08:00 body close 1.43728 сквозь зону и EQL 1.43830, слив до 1.43294 (-63 pips от entry) в H4/H1 bull FVG; TP1 1.44107 после SL не торговался. Пятничная фиксация после +127 pips CPI: long в глубоком D1 premium - 0 из 5 (правило из proposal нарушено самим утренним раном)."
+  },
+  "last_checked": "2026-12-11T13:00:00+01:00",
+  "note": "1.5 pips под Asia low 1.43935 = OTE 62-79% (1.43948-1.43895) плеча H1 1.43830->1.44140; SL 1.43720 = 11 pips под H1 EQL 1.43830/31 (следующий sell-side пул). TP1 = EQH 1.44127/29 - 2 pips. Вход на 90.6% D1-диапазона (premium) после D1 BOS над 1.43845. Снять до 18:30 (пятница)."
+ },
+ {
+  "id": "2026-12-11-pm",
+  "side": "SELL",
+  "basis": "OTE",
+  "entry": 1.4376,
+  "sl": 1.4399,
+  "tp1": 1.43296,
+  "rr_tp1": 2.02,
+  "zone_high": 1.4383,
+  "zone_low": 1.4374,
+  "price_at_creation": 1.43538,
+  "created_at": "2026-12-11T13:10:00+01:00",
+  "expires": "2026-12-11T23:59:00+01:00",
   "status": "PENDING",
   "filled_at": null,
   "closed_at": null,
   "result_r": null,
   "result_pips": null,
-  "closest_approach": 14.6,
+  "closest_approach": 22.2,
   "ambiguous": false,
   "adjusted": false,
   "review": null,
-  "last_checked": "2026-12-11T07:00:00+01:00",
-  "note": "1.5 pips под Asia low 1.43935 = OTE 62-79% (1.43948-1.43895) плеча H1 1.43830->1.44140; SL 1.43720 = 11 pips под H1 EQL 1.43830/31 (следующий sell-side пул). TP1 = EQH 1.44127/29 - 2 pips. Вход на 90.6% D1-диапазона (premium) после D1 BOS над 1.43845. Снять до 18:30 (пятница)."
+  "last_checked": "2026-12-11T13:00:00+01:00",
+  "note": "1.2 pips над M5 EQH 1.43740/44/48 (09:00-09:15) = OTE 61% плеча 1.44063->1.43294 = нижний край H1 bear FVG 1.43748-1.44001; SL над H1 PL 1.43887 + 10 pips; против H4 (HL 1.42944 цел), по H1 (CHoCH вниз) и по D1 PD (74%). Снять до 18:30 (пятница)."
  }
 ]
