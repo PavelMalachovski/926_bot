@@ -1,26 +1,26 @@
 {
- "updated_at": "2026-12-10T14:06:00+01:00",
- "orders": 84,
+ "updated_at": "2026-12-11T08:10:00+01:00",
+ "orders": 85,
  "filled": 55,
  "tp": 24,
  "sl": 21,
- "be": 9,
- "open": 1,
- "pending": 0,
+ "be": 10,
+ "open": 0,
+ "pending": 1,
  "expired": 28,
  "invalidated": 1,
  "unknown": 0,
  "winrate": 53.3,
  "fill_rate": 65.5,
- "total_r": 14.35,
- "avg_r": 0.27,
- "total_usd": 271.38,
+ "total_r": 14.57,
+ "avg_r": 0.26,
+ "total_usd": 278.08,
  "am": {
-  "orders": 47,
+  "orders": 48,
   "filled": 33,
   "tp": 15,
   "sl": 9,
-  "total_r": 12.56
+  "total_r": 12.78
  },
  "pm": {
   "orders": 37,
@@ -47,22 +47,22 @@
   "total_usd": 0
  },
  "v3": {
-  "orders": 47,
+  "orders": 48,
   "filled": 35,
   "tp": 16,
   "sl": 13,
-  "be": 5,
-  "open": 1,
-  "pending": 0,
+  "be": 6,
+  "open": 0,
+  "pending": 1,
   "expired": 12,
   "invalidated": 0,
   "unknown": 0,
   "winrate": 55.2,
   "fill_rate": 74.5,
-  "total_r": 6.05,
+  "total_r": 6.27,
   "avg_r": 0.18,
-  "total_usd": 130.64
+  "total_usd": 137.34
  },
- "last10": "TSTTSTBTSS",
- "review": "б) WR 53.3% (24TP/21SL) < 65% при 45 закрытых, avg_r +0.27, ΣR +14.35 — система в плюсе. В этом ране закрытий нет: 10-am BUY FVG∩OTE (L1 1461.37 / L2 1469.37) → OPEN L1+L2 на judas↓ Лондона (LOD 1450.07, зона удержала телом), плавающий +0.44R; решение 4Д — частичная фиксация L2 до CPI 14:30. Причины SL: AGAINST_HTF 11, ZONE_FAILED 8, STOP_HUNT 2. Хуже: BUY 4TP/9SL/1BE (−3.90R) против SELL 20TP/12SL/8BE (+18.25R, WR 62.5%); pm 9TP/12SL/1BE (+1.79R) против am 15TP/9SL/8BE (+12.56R). Basis: голый FVG (до v3) 4TP/6SL/1BE +0.65R, FVG∩OTE 2TP/3SL +0.56R, OTE∩OB 8TP/7SL/4BE +2.62R против OB 7TP/3SL/4BE +7.02R. v3: только L2 — 7TP/0SL/1BE (+4.32R), L1+L2 — 8TP/11SL/3BE (+1.98R), только L1 — 1TP/2SL/1BE (−0.25R). Правка (предложение): П15 — пока D1 LH/LL BUY LIMIT не давать: WR 62.5% вместо 53.3%, ΣR +18.25 вместо +14.35; 10-am (BUY при D1 LH/LL, L1+L2) — открытый тест П15, итог в следующем ране. П14, П12, П10, П8, П11 — в силе. в) fill 65.5% (55/84) ≥ 65% — разбор недошедших не требуется; v3 74.5% (35/47). П13, П9 — в силе."
+ "last10": "STTSTBTSSB",
+ "review": "б) WR 53.3% (24TP/21SL) < 65% при 45 закрытых, avg_r +0.26, ΣR +14.57 — система в плюсе. Закрылся 10-am: BUY FVG∩OTE L1+L2 → BE +0.22R (+6.70$: L2 частично 1478.76 до CPI + остаток L1 в BE 1465.37 CPI-баром 14:30, TP1 1510.62 не взят) — тест П15 (BUY при D1 LH/LL) дал не TP, но и не SL. Причины SL: AGAINST_HTF 11, ZONE_FAILED 8, STOP_HUNT 2. Хуже: BUY 4TP/9SL/2BE (−3.68R) против SELL 20TP/12SL/8BE (+18.25R, WR 62.5%); pm 9TP/12SL/1BE (+1.79R) против am 15TP/9SL/9BE (+12.78R). Basis: голый FVG (до v3) 4TP/6SL/1BE +0.65R, FVG∩OTE 2TP/3SL/1BE +0.78R, OTE∩OB 8TP/7SL/4BE +2.62R против OB 7TP/3SL/4BE +7.02R. v3: только L2 — 7TP/0SL/1BE (+4.32R), L1+L2 — 8TP/11SL/4BE (+2.20R), только L1 — 1TP/2SL/1BE (−0.25R). Правка (предложение): П15 — пока D1 LH/LL BUY LIMIT не давать: WR 62.5% вместо 53.3%, ΣR +18.25 вместо +14.57. 11-am — SELL по H1↓/D1 LH/LL, но против H4 swing ↑ и в D1 discount 46.6% (⚠ AGAINST_HTF) — итог в дневном ране. П14, П12, П10, П8, П11 — в силе. в) fill 65.5% (55/84) ≥ 65% — разбор недошедших не требуется; v3 74.5% (35/47). П13, П9 — в силе."
 }
