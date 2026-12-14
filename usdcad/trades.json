@@ -2025,16 +2025,19 @@
   "price_at_creation": 1.43538,
   "created_at": "2026-12-11T13:10:00+01:00",
   "expires": "2026-12-11T23:59:00+01:00",
-  "status": "OPEN",
+  "status": "SL",
   "filled_at": "2026-12-11T15:00:00+01:00",
-  "closed_at": null,
-  "result_r": null,
-  "result_pips": null,
+  "closed_at": "2026-12-14T09:15:00+01:00",
+  "result_r": -1.0,
+  "result_pips": -23.0,
   "closest_approach": 0.0,
   "ambiguous": false,
   "adjusted": false,
-  "review": null,
-  "last_checked": "2026-12-14T07:05:00+01:00",
+  "review": {
+   "cause": "AGAINST_HTF",
+   "note": "SELL 1.43760 против H4 (HL 1.42944 цел, H4 bull) в 74% D1: SL 1.43990 выбит 09:15 пн (high 1.44009) на лондонском продолжении вверх после Judas до 1.43729; TP1 1.43296 не торговался, цена ушла до 1.44066. Шорт против H4 только по H1 CHoCH - 9-й AGAINST_HTF."
+  },
+  "last_checked": "2026-12-14T13:00:00+01:00",
   "note": "1.2 pips над M5 EQH 1.43740/44/48 (09:00-09:15) = OTE 61% плеча 1.44063->1.43294 = нижний край H1 bear FVG 1.43748-1.44001; SL над H1 PL 1.43887 + 10 pips; против H4 (HL 1.42944 цел), по H1 (CHoCH вниз) и по D1 PD (74%). Снять до 18:30 (пятница). | 14.12: исполнен в часе 15:00 пт (H1 high 1.43850; M5 за пт 13:00-23:00 в выгрузке нет, время входа по H1, SL/TP после входа по H1 не задеты: max 1.43954 пн 03:00 < SL 1.4399, min 1.43534 > TP1 1.43296). Выходные бары Twelve Data (сб/вс) не учитывались."
  },
  {
@@ -2050,16 +2053,44 @@
   "price_at_creation": 1.43857,
   "created_at": "2026-12-14T07:10:00+01:00",
   "expires": "2026-12-14T23:59:00+01:00",
+  "status": "INVALIDATED",
+  "filled_at": null,
+  "closed_at": "2026-12-14T09:00:00+01:00",
+  "result_r": null,
+  "result_pips": null,
+  "closest_approach": 17.4,
+  "ambiguous": false,
+  "adjusted": false,
+  "review": {
+   "cause": "NO_PULLBACK",
+   "note": "BUY 1.43555 30.2 pips под ценой: откат лишь до 1.43729 (08:15, Judas Лондона, 12.8 pips = 42% пути) - удержал Asia EQL 1.43715-1.43740, не дошёл 17.4 pips; TP1 1.43950 взят 09:00 до исполнения -> снят по правилу, high 1.44066. Вход в верх H1 OB пт оказался на 2 пула глубже реального отката (24-й NO_PULLBACK)."
+  },
+  "last_checked": "2026-12-14T13:00:00+01:00",
+  "note": "верх H1 bull OB пт 13:00 (1.43369-1.43552) = OTE 62% плеча 1.43294->1.43954 (1.43545), над M5/H1 EQL 1.43534/41; SL под Strong Low 1.43294 - 10 pips. По H4/H1, но D1 premium 88% и RR TP1 1.09 - два предупреждения."
+ },
+ {
+  "id": "2026-12-14-pm",
+  "side": "BUY",
+  "basis": "OTE",
+  "entry": 1.43695,
+  "sl": 1.43434,
+  "tp1": 1.44125,
+  "rr_tp1": 1.65,
+  "zone_high": 1.4374,
+  "zone_low": 1.43534,
+  "price_at_creation": 1.44042,
+  "created_at": "2026-12-14T13:10:00+01:00",
+  "expires": "2026-12-14T23:59:00+01:00",
   "status": "PENDING",
   "filled_at": null,
   "closed_at": null,
   "result_r": null,
   "result_pips": null,
-  "closest_approach": 30.2,
+  "closest_approach": 34.7,
   "ambiguous": false,
   "adjusted": false,
   "review": null,
-  "last_checked": "2026-12-14T07:05:00+01:00",
-  "note": "верх H1 bull OB пт 13:00 (1.43369-1.43552) = OTE 62% плеча 1.43294->1.43954 (1.43545), над M5/H1 EQL 1.43534/41; SL под Strong Low 1.43294 - 10 pips. По H4/H1, но D1 premium 88% и RR TP1 1.09 - два предупреждения."
+  "last_checked": "2026-12-14T13:00:00+01:00",
+  "note": "0.3 pips под sell-side пулом Asia/вс EQL 1.43698-1.43740 и лондонским low 1.43729 (за OTE 79% плеча 1.43729->1.44066 = 1.43800); SL 1.43434 = 10 pips под пт NY EQL 1.43534/41. Вход на 81% D1 (premium, но < 85%); CAD CPI 14:30 - зона входа почти наверняка торгуется в блэкауте. TP1 = EQH/PDH 1.44127/29 - 0.4."
  }
 ]
