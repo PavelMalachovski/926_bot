@@ -2081,16 +2081,44 @@
   "price_at_creation": 1.44042,
   "created_at": "2026-12-14T13:10:00+01:00",
   "expires": "2026-12-14T23:59:00+01:00",
+  "status": "EXPIRED",
+  "filled_at": null,
+  "closed_at": null,
+  "result_r": null,
+  "result_pips": null,
+  "closest_approach": 31.6,
+  "ambiguous": false,
+  "adjusted": false,
+  "review": {
+   "cause": "NO_PULLBACK",
+   "note": "BUY 1.43695 в OTE 34.7 pips под ценой: откат лишь до 1.44011 (13:25, 3.1 pips = 9% пути), TP1 1.44125 взят 13:40 до исполнения, CAD CPI 14:30 дал BOS над PWH 1.44140 и high 1.44486; лимит истёк в 23:59 (25-й NO_PULLBACK)."
+  },
+  "last_checked": "2026-12-15T07:05:00+01:00",
+  "note": "0.3 pips под sell-side пулом Asia/вс EQL 1.43698-1.43740 и лондонским low 1.43729 (за OTE 79% плеча 1.43729->1.44066 = 1.43800); SL 1.43434 = 10 pips под пт NY EQL 1.43534/41. Вход на 81% D1 (premium, но < 85%); CAD CPI 14:30 - зона входа почти наверняка торгуется в блэкауте. TP1 = EQH/PDH 1.44127/29 - 0.4."
+ },
+ {
+  "id": "2026-12-15-am",
+  "side": "BUY",
+  "basis": "OB",
+  "entry": 1.43965,
+  "sl": 1.43629,
+  "tp1": 1.4436,
+  "rr_tp1": 1.18,
+  "zone_high": 1.43971,
+  "zone_low": 1.43866,
+  "price_at_creation": 1.44307,
+  "created_at": "2026-12-15T07:10:00+01:00",
+  "expires": "2026-12-15T23:59:00+01:00",
   "status": "PENDING",
   "filled_at": null,
   "closed_at": null,
   "result_r": null,
   "result_pips": null,
-  "closest_approach": 34.7,
+  "closest_approach": 34.2,
   "ambiguous": false,
   "adjusted": false,
   "review": null,
-  "last_checked": "2026-12-14T13:00:00+01:00",
-  "note": "0.3 pips под sell-side пулом Asia/вс EQL 1.43698-1.43740 и лондонским low 1.43729 (за OTE 79% плеча 1.43729->1.44066 = 1.43800); SL 1.43434 = 10 pips под пт NY EQL 1.43534/41. Вход на 81% D1 (premium, но < 85%); CAD CPI 14:30 - зона входа почти наверняка торгуется в блэкауте. TP1 = EQH/PDH 1.44127/29 - 0.4."
+  "last_checked": "2026-12-15T07:05:00+01:00",
+  "note": "H1 OB 11:00 пн (1.43866-1.43971) = OTE 70.5-79% плеча 1.43729->1.44486, под H1 FVG 1.43971-1.44011; SL 10 pips под Strong Low 1.43729; вход на 80.5% D1-диапазона; TP1 Asia EQH 1.44364."
  }
 ]
