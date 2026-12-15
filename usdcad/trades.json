@@ -2102,8 +2102,8 @@
   "basis": "OB",
   "entry": 1.43965,
   "sl": 1.43629,
-  "tp1": 1.4436,
-  "rr_tp1": 1.18,
+  "tp1": 1.4448,
+  "rr_tp1": 1.53,
   "zone_high": 1.43971,
   "zone_low": 1.43866,
   "price_at_creation": 1.44307,
@@ -2114,11 +2114,11 @@
   "closed_at": null,
   "result_r": null,
   "result_pips": null,
-  "closest_approach": 34.2,
+  "closest_approach": 17.6,
   "ambiguous": false,
-  "adjusted": false,
+  "adjusted": true,
   "review": null,
-  "last_checked": "2026-12-15T07:05:00+01:00",
-  "note": "H1 OB 11:00 пн (1.43866-1.43971) = OTE 70.5-79% плеча 1.43729->1.44486, под H1 FVG 1.43971-1.44011; SL 10 pips под Strong Low 1.43729; вход на 80.5% D1-диапазона; TP1 Asia EQH 1.44364."
+  "last_checked": "2026-12-15T13:00:00+01:00",
+  "note": "H1 OB 11:00 пн (1.43866-1.43971) = OTE 70.5-79% плеча 1.43729->1.44486, под H1 FVG 1.43971-1.44011; SL 10 pips под Strong Low 1.43729; вход на 80.5% D1-диапазона; TP1 Asia EQH 1.44364. | 13:10: TP1 перенесён 1.44360->1.44480 (под PDH 1.44486): Asia EQH 1.44364 снят в 07:10 (high 1.44395)."
  }
 ]

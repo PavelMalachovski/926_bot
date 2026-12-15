@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-15",
+ "created_at": "2026-12-15T13:10:00+01:00",
+ "price_at_creation": 1.44338,
+ "morning_order_status": "НЕ ДОШЛА: BUY LIMIT 1.43965 не исполнен, ближе всего 17.6 pips (low 1.44141 в 09:25, Judas Лондона); инвалидации (H1 body close < 1.43866) не было, TP3 1.44690 не торговался",
+ "morning_order_action": "оставить через PPI (SL 33.6 pips за Strong Low 1.43729 - 10 pips, вне досягаемости обычного PPI-спайка), TP1 перенести 1.44360 -> 1.44480 (Asia EQH 1.44364 снят в 07:10), TP2 1.44690, TP3 1.44950; снять в 23:59",
+ "morning_order_adjusted": {"side": "BUY", "entry": 1.43965, "sl": 1.43629, "tp1": 1.4448, "tp2": 1.4469, "tp3": 1.4495, "rr": {"tp1": 1.53, "tp2": 2.16, "tp3": 2.93}, "risk_pips": 33.6, "risk_usd_1lot": 232.8, "distance_pips": 37.3},
+ "setup_valid": false,
+ "bias": "long",
+ "order": null,
+ "no_order_reason": "Единственный long по структуре (H1 FVG 1.44066-1.44118 под London low 1.44141, SL за H1 OB 1.43866 - 10 pips) даёт RR к ближайшему пулу (Asia high 1.44395) 0.79 и к PDH 1.30, сидит в блэкауте PPI 13:30-14:45 и на 94.5% D1-диапазона; к тому же это та же зона, что и у утреннего лимита. Шорт - против H4/H1 без H1 CHoCH.",
+ "scenarios": ["После PPI: sweep London low 1.44141 / M5 HL 1.44222 + M5 CHoCH вверх -> long по рынку к Asia high 1.44395 / PDH 1.44486", "Sweep PDH 1.44486 + M5 CHoCH вниз -> только наблюдать; шорт к London low 1.44141 лишь после H1 body close < 1.44141", "H1 body close < 1.43866 -> утренний лимит снять, bias long отменён"],
+ "invalidation": {"level": 1.43866, "rule": "H1 body close ниже 1.43866 до исполнения утреннего лимита -> снять"},
+ "levels": {"asia_high": 1.44395, "asia_low": 1.44211, "london_high": 1.44377, "london_low": 1.44141, "m5_hl": 1.44222, "pdh": 1.44486, "pdl": 1.43715, "pwh": 1.4414, "pwl": 1.41986, "eqh": [1.44364, 1.44369, 1.44377], "eql": 1.44202, "d1_range_high": 1.44486, "d1_range_low": 1.41809, "d1_eq": 1.43148, "week_open": 1.43806, "h1_leg": [1.43729, 1.44486], "h1_ote": [1.43888, 1.44017], "h1_fvg": [1.44066, 1.44118], "swept_today": ["Asia EQH 1.44364 (07:10, high 1.44395)", "Asia low 1.44211 / EQL 1.44202 (09:25 Judas, low 1.44141)"]},
+ "d1_context": "Из утреннего JSON: D1 bull, HH 1.44486. С утра: цена 1.44338 = 94.5% диапазона 1.41809-1.44486 (утром 93%), новых HH нет, день внутри 1.44141-1.44395 (25 pips).",
+ "h4_context": "H4 (ресемпл H1): вверх, HH 1.44486 (14.12 16:00), откат в H4 FVG 1.44066-1.44202 до 1.44141. H1: после HH боковик, Judas 09:25 снял Asia low, M5 CHoCH вверх ~09:45 (над 1.44255), HL 1.44222, H1 protected low 1.44109.",
+ "news": [{"time": "2026-12-15T14:30:00+01:00", "country": "USD", "title": "Core PPI m/m, PPI m/m"}, {"time": "2026-12-16T14:30:00+01:00", "country": "USD", "title": "Core Retail Sales m/m, Retail Sales m/m"}],
+ "warnings": ["Нового ордера нет: RR < 1:2, вход в 94.5% D1 premium, блэкаут PPI 13:30-14:45", "Утренний лимит остаётся на PPI: 37.3 pips до entry, исполнение на спайке возможно", "Утренний TP1 1.44480 = 1:1.53 < 1:2"]
+}
