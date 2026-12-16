@@ -2137,16 +2137,44 @@
   "price_at_creation": 1.4447,
   "created_at": "2026-12-16T07:10:00+01:00",
   "expires": "2026-12-16T23:59:00+01:00",
+  "status": "INVALIDATED",
+  "filled_at": null,
+  "closed_at": "2026-12-16T08:30:00+01:00 (TP1 1.44480 traded, M5 08:30 high 1.44480, before fill)",
+  "result_r": null,
+  "result_pips": null,
+  "closest_approach": 24.6,
+  "ambiguous": false,
+  "adjusted": false,
+  "review": {
+   "cause": "NO_PULLBACK",
+   "note": "BUY 1.44149 32.1 pips под ценой: откат только до 1.44395 (M5 08:05, Judas Лондона) - 7.5 из 32.1 pips = 23% пути, не дошёл 24.6 pips; удержал H1 bull OB 07:00/ретест пробитого Asia-уровня 1.444. TP1 EQH 1.44480 взят 08:30, TP2 1.44625 - 09:50, хай 1.44740 в 10:05 - без исполнения, снят по правилу. Вход в H1 OB 15.12 20:00 был на 2 пула глубже реального отката (26-й NO_PULLBACK); лимит у 50% Asia-диапазона/верх 1.4440 исполнился бы и дошёл до TP2."
+  },
+  "last_checked": "2026-12-16T13:00:00+01:00",
+  "note": "H1 OB 15.12 20:00 (1.44076-1.44149, ближний край = вход, урок 15.12) внутри OTE 62-79% плеча 1.43973->1.44478 (1.44165-1.44079) и тела H4 OB 15.12 13:00; SL 10 pips под Strong Low 1.43973; TP1 под EQH/HH 1.44471-1.44486. Вход на 87% D1-диапазона (premium), RR TP1 1:1.2, Retail Sales 14:30."
+ },
+ {
+  "id": "2026-12-16-pm",
+  "side": "BUY",
+  "basis": "OTE",
+  "entry": 1.44505,
+  "sl": 1.44295,
+  "tp1": 1.4474,
+  "rr_tp1": 1.12,
+  "zone_high": 1.44526,
+  "zone_low": 1.44465,
+  "price_at_creation": 1.44609,
+  "created_at": "2026-12-16T13:15:00+01:00",
+  "expires": "2026-12-16T23:59:00+01:00",
   "status": "PENDING",
   "filled_at": null,
   "closed_at": null,
   "result_r": null,
   "result_pips": null,
-  "closest_approach": 32.1,
+  "closest_approach": 10.4,
   "ambiguous": false,
   "adjusted": false,
   "review": null,
-  "last_checked": "2026-12-16T07:05:00+01:00",
-  "note": "H1 OB 15.12 20:00 (1.44076-1.44149, ближний край = вход, урок 15.12) внутри OTE 62-79% плеча 1.43973->1.44478 (1.44165-1.44079) и тела H4 OB 15.12 13:00; SL 10 pips под Strong Low 1.43973; TP1 под EQH/HH 1.44471-1.44486. Вход на 87% D1-диапазона (premium), RR TP1 1:1.2, Retail Sales 14:30."
+  "last_checked": "2026-12-16T13:00:00+01:00",
+  "note": "OTE 62-79% плеча 1.44395->1.44740 (1.44467-1.44526) = низ H1 FVG 1.44508 / пробитый EQH-PDH 1.44471-1.44508 / верх тела H1 OB 07:00 1.44465; SL под Strong Low 1.44395 - 10 pips. Предупреждения: RR TP1 1.12, D1 premium ~100%, вход в блэкауте Retail Sales 14:30."
  }
 ]
