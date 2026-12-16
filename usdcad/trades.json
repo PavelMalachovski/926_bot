@@ -2109,16 +2109,44 @@
   "price_at_creation": 1.44307,
   "created_at": "2026-12-15T07:10:00+01:00",
   "expires": "2026-12-15T23:59:00+01:00",
+  "status": "EXPIRED",
+  "filled_at": null,
+  "closed_at": null,
+  "result_r": null,
+  "result_pips": null,
+  "closest_approach": 0.8,
+  "ambiguous": false,
+  "adjusted": true,
+  "review": {
+   "cause": "DEEP_ENTRY",
+   "note": "Откат дошёл до 1.43973 (15:50, после PPI-блэкаута) — 0.8 pips до entry 1.43965, 97.7% пути от 1.44307 (33.4 из 34.2 pips). Удержал верхний край H1 OB 1.43971 (+0.2 pips): вход надо было ставить на ближний край зоны, а не на 1.43965. После — рост до 1.44478 (16.12 06:25), TP1 1.44480 не взят на 0.2 pips; исполненный лимит сейчас был бы ~+1.5R плавающих."
+  },
+  "last_checked": "2026-12-16T07:05:00+01:00",
+  "note": "H1 OB 11:00 пн (1.43866-1.43971) = OTE 70.5-79% плеча 1.43729->1.44486, под H1 FVG 1.43971-1.44011; SL 10 pips под Strong Low 1.43729; вход на 80.5% D1-диапазона; TP1 Asia EQH 1.44364. | 13:10: TP1 перенесён 1.44360->1.44480 (под PDH 1.44486): Asia EQH 1.44364 снят в 07:10 (high 1.44395)."
+ },
+ {
+  "id": "2026-12-16-am",
+  "side": "BUY",
+  "basis": "OB",
+  "entry": 1.44149,
+  "sl": 1.43873,
+  "tp1": 1.4448,
+  "rr_tp1": 1.2,
+  "zone_high": 1.44175,
+  "zone_low": 1.44076,
+  "price_at_creation": 1.4447,
+  "created_at": "2026-12-16T07:10:00+01:00",
+  "expires": "2026-12-16T23:59:00+01:00",
   "status": "PENDING",
   "filled_at": null,
   "closed_at": null,
   "result_r": null,
   "result_pips": null,
-  "closest_approach": 17.6,
+  "closest_approach": 32.1,
   "ambiguous": false,
-  "adjusted": true,
+  "adjusted": false,
   "review": null,
-  "last_checked": "2026-12-15T13:00:00+01:00",
-  "note": "H1 OB 11:00 пн (1.43866-1.43971) = OTE 70.5-79% плеча 1.43729->1.44486, под H1 FVG 1.43971-1.44011; SL 10 pips под Strong Low 1.43729; вход на 80.5% D1-диапазона; TP1 Asia EQH 1.44364. | 13:10: TP1 перенесён 1.44360->1.44480 (под PDH 1.44486): Asia EQH 1.44364 снят в 07:10 (high 1.44395)."
+  "last_checked": "2026-12-16T07:05:00+01:00",
+  "note": "H1 OB 15.12 20:00 (1.44076-1.44149, ближний край = вход, урок 15.12) внутри OTE 62-79% плеча 1.43973->1.44478 (1.44165-1.44079) и тела H4 OB 15.12 13:00; SL 10 pips под Strong Low 1.43973; TP1 под EQH/HH 1.44471-1.44486. Вход на 87% D1-диапазона (premium), RR TP1 1:1.2, Retail Sales 14:30."
  }
 ]
