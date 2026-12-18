@@ -2190,16 +2190,44 @@
   "price_at_creation": 1.4466,
   "created_at": "2026-12-17T07:10:00+01:00",
   "expires": "2026-12-17T23:59:00+01:00",
-  "status": "OPEN",
+  "status": "SL",
   "filled_at": "2026-12-17T10:00:00+01:00",
+  "closed_at": "2026-12-18T02:00:00+01:00",
+  "result_r": -0.84,
+  "result_pips": -28.1,
+  "closest_approach": 0.0,
+  "ambiguous": false,
+  "adjusted": true,
+  "review": {
+   "cause": "AGAINST_HTF",
+   "note": "BUY 1.44560 (OTE, D1 premium 91%) исполнен 17.12 10:00, MFE +14.8 pips (15:00 high 1.44708, TP1 1.44927 недобран 21.9), H1 16:00/20:00 тела закрылись под OTE-зоной 1.44453; H1 01:00 body close 1.44279 < Strong Low 1.44327 = H4 CHoCH вниз -> закрыт по правилу инвалидации на 1.44279 (-28.1 pips / -0.84R), механический SL 1.44227 был бы снят в 02:15 (low 1.44204), затем 1.44116. Лонги выше 85% D1: 0 из 6."
+  },
+  "last_checked": "2026-12-18T07:00:00+01:00",
+  "note": "OTE 62-79% H4/H1 плеча 1.44327->1.44927 (1.44453-1.44555) + низ H1 FVG 1.44560-1.44657 (заполнен на 46%); SL под Strong Low 1.44327 - 10 pips. ⚠ RR TP1 1.10, D1 premium 91%. | 13:05: исполнен M5 10:00 (low 1.44552), MAE 1.44410 (10:30) = -15.0 pips/-0.45R, H1 OB 16.12 14:00 удержал; в 13:05 1.44516 = -4.4 pips. SL/TP без изменений. | 18.12 07:00: H1 01:00 body close 1.44279 под Strong Low -> закрыт вручную по правилу midday, -0.84R."
+ },
+ {
+  "id": "2026-12-18-am",
+  "side": "SELL",
+  "basis": "FVG",
+  "entry": 1.44262,
+  "sl": 1.44405,
+  "tp1": 1.44045,
+  "rr_tp1": 1.52,
+  "zone_high": 1.44353,
+  "zone_low": 1.44239,
+  "price_at_creation": 1.44143,
+  "created_at": "2026-12-18T07:15:00+01:00",
+  "expires": "2026-12-18T23:59:00+01:00",
+  "status": "PENDING",
+  "filled_at": null,
   "closed_at": null,
   "result_r": null,
   "result_pips": null,
-  "closest_approach": 0.0,
+  "closest_approach": 11.9,
   "ambiguous": false,
   "adjusted": false,
   "review": null,
-  "last_checked": "2026-12-17T13:05:00+01:00",
-  "note": "OTE 62-79% H4/H1 плеча 1.44327->1.44927 (1.44453-1.44555) + низ H1 FVG 1.44560-1.44657 (заполнен на 46%); SL под Strong Low 1.44327 - 10 pips. ⚠ RR TP1 1.10, D1 premium 91%. | 13:05: исполнен M5 10:00 (low 1.44552), MAE 1.44410 (10:30) = -15.0 pips/-0.45R, H1 OB 16.12 14:00 удержал; в 13:05 1.44516 = -4.4 pips. SL/TP без изменений."
+  "last_checked": "2026-12-18T07:00:00+01:00",
+  "note": "Шорт после H4 CHoCH вниз (H1 01:00 close 1.44279 < Strong Low 1.44327): вход 2.2 pips над Asia M5 EQH 1.44239/40 и 0.5 над 1.44257, под H1 bear FVG 1.44304-1.44353 (= H1 OTE 62% 1.44322 / флип PDL 1.44356). SL 1.44405 = 10 pips над M5 swing high 1.44304. TP1 EQL 1.44008/1.44036 (1.44045), TP2 low 15.12 1.43973 (1.43980), TP3 H4 lows 14.12 1.43855 (1.43860). ⚠ RR TP1 1.52 < 2, D1 тренд bull, цена у PWH 1.44140 / в H4 bull OB 1.43973-1.44339; календарь недоступен."
  }
 ]
