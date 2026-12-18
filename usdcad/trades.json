@@ -2218,16 +2218,44 @@
   "price_at_creation": 1.44143,
   "created_at": "2026-12-18T07:15:00+01:00",
   "expires": "2026-12-18T23:59:00+01:00",
+  "status": "SL",
+  "filled_at": "2026-12-18T08:20:00+01:00",
+  "closed_at": "2026-12-18T10:15:00+01:00",
+  "result_r": -1.0,
+  "result_pips": -14.3,
+  "closest_approach": 0.0,
+  "ambiguous": false,
+  "adjusted": false,
+  "review": {
+   "cause": "AGAINST_HTF",
+   "note": "SELL 1.44262 исполнен M5 08:20 на London-ралли после sweep Asia L 1.44087 (07:50) из H4 bull OB 1.43973-1.44339; MFE +3.7 pips (09:00 low 1.44225), TP1 1.44045 не тронут. H1 10:00 body close 1.44360 над зоной 1.44353, SL 1.44405 снят M5 10:15 (1.44417), дальше 1.44491 - не stop hunt, а реальный H1 CHoCH вверх. Шорт против D1 bull HH/HL из H4 demand: H4 CHoCH 01:00 оказался девиацией."
+  },
+  "last_checked": "2026-12-18T13:00:00+01:00",
+  "note": "Шорт после H4 CHoCH вниз (H1 01:00 close 1.44279 < Strong Low 1.44327): вход 2.2 pips над Asia M5 EQH 1.44239/40 и 0.5 над 1.44257, под H1 bear FVG 1.44304-1.44353 (= H1 OTE 62% 1.44322 / флип PDL 1.44356). SL 1.44405 = 10 pips над M5 swing high 1.44304. TP1 EQL 1.44008/1.44036 (1.44045), TP2 low 15.12 1.43973 (1.43980), TP3 H4 lows 14.12 1.43855 (1.43860). ⚠ RR TP1 1.52 < 2, D1 тренд bull, цена у PWH 1.44140 / в H4 bull OB 1.43973-1.44339; календарь недоступен. | 13:05: исполнен M5 08:20, SL M5 10:15, -14.3 pips / -1R."
+ },
+ {
+  "id": "2026-12-18-pm",
+  "side": "BUY",
+  "basis": "OB",
+  "entry": 1.44285,
+  "sl": 1.44125,
+  "tp1": 1.44545,
+  "rr_tp1": 1.63,
+  "zone_high": 1.44293,
+  "zone_low": 1.44225,
+  "price_at_creation": 1.44449,
+  "created_at": "2026-12-18T13:05:00+01:00",
+  "expires": "2026-12-18T23:59:00+01:00",
   "status": "PENDING",
   "filled_at": null,
   "closed_at": null,
   "result_r": null,
   "result_pips": null,
-  "closest_approach": 11.9,
+  "closest_approach": 16.4,
   "ambiguous": false,
   "adjusted": false,
   "review": null,
-  "last_checked": "2026-12-18T07:00:00+01:00",
-  "note": "Шорт после H4 CHoCH вниз (H1 01:00 close 1.44279 < Strong Low 1.44327): вход 2.2 pips над Asia M5 EQH 1.44239/40 и 0.5 над 1.44257, под H1 bear FVG 1.44304-1.44353 (= H1 OTE 62% 1.44322 / флип PDL 1.44356). SL 1.44405 = 10 pips над M5 swing high 1.44304. TP1 EQL 1.44008/1.44036 (1.44045), TP2 low 15.12 1.43973 (1.43980), TP3 H4 lows 14.12 1.43855 (1.43860). ⚠ RR TP1 1.52 < 2, D1 тренд bull, цена у PWH 1.44140 / в H4 bull OB 1.43973-1.44339; календарь недоступен."
+  "last_checked": "2026-12-18T13:00:00+01:00",
+  "note": "Лонг после H1 CHoCH вверх (close 12:00 1.44449 > LH 1.44429) и провала H4 CHoCH вниз: M5 OB 09:25 1.44254-1.44293 = 50% H1 плеча 1.44087->1.44491 (1.44289), над Strong Low 1.44225 и флипом Asia EQH 1.44239. SL 1.44125 = Strong Low - 10 pips. TP1 EQH 1.44536/48/54 (1.44545), TP2 H1 high 17.12 1.44708 (1.44705), TP3 PDH 1.44855 (1.44850). ⚠ RR TP1 1.63 < 2, D1 premium ~80% на входе."
  }
 ]

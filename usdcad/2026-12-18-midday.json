@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-18",
+ "created_at": "2026-12-18T13:05:00+01:00",
+ "price_at_creation": 1.44449,
+ "morning_order_status": "ЗАКРЫТ ПО SL",
+ "morning_order_note": "SELL LIMIT 1.44262 исполнен M5 08:20 (high 1.44294); MFE +3.7 pips (09:00 low 1.44225); SL 1.44405 снят M5 10:15 (high 1.44417). Итог -14.3 pips / -1R / ~-$99 на 1.00 лот. TP1 1.44045 не тронут, после SL цена ушла к 1.44491.",
+ "morning_action": "нечего снимать - ордер закрыт по SL",
+ "adjustments": null,
+ "setup_valid": true,
+ "bias": "long",
+ "order": {
+  "side": "BUY",
+  "entry": 1.44285,
+  "sl": 1.44125,
+  "tp1": 1.44545,
+  "tp2": 1.44705,
+  "tp3": 1.4485,
+  "zone_high": 1.44293,
+  "zone_low": 1.44225,
+  "basis": "M5 OB 09:25 (1.44254-1.44293) = 50% H1 плеча 1.44087->1.44491 (1.44289), над M5 Strong Low 1.44225 / флипом Asia EQH 1.44239",
+  "risk_pips": 16.0,
+  "expires": "2026-12-18T23:59:00+01:00"
+ },
+ "invalidation": {
+  "level": 1.44225,
+  "rule": "H1 body close < 1.44225 (Strong Low плеча) до исполнения -> снять лимит; TP1 1.44545 взят до исполнения -> снять, не гнаться"
+ },
+ "levels": {
+  "london_high": 1.44491,
+  "london_low": 1.44111,
+  "asia_high": 1.44429,
+  "asia_low": 1.44087,
+  "asia_high_swept": "11:10",
+  "asia_low_swept": "07:50",
+  "pdh": 1.44855,
+  "pdl": 1.44356,
+  "pdl_reclaimed": true,
+  "pwh": 1.4414,
+  "eqh": 1.44548,
+  "h1_swing_low": 1.44087,
+  "h1_swing_high": 1.44491,
+  "h1_ote_62_79": [
+   1.44172,
+   1.44241
+  ],
+  "h1_fvg": [
+   1.44173,
+   1.44225
+  ],
+  "strong_low": 1.44225
+ },
+ "h4_context": "H4 (ресемпл): CHoCH вниз 01:00 (close под Strong Low 1.44327) не получил продолжения - H4 bull OB 1.43973-1.44339 удержал, бар 08-12 закрылся 1.44398 над 1.44327 = девиация. H1: CHoCH вверх (12:00 close 1.44449 > LH 1.44429), плечо 1.44087->1.44491. D1 bull, цена ~84% range (premium).",
+ "news": [],
+ "news_note": "FF: красных USD/CAD после 14:00 18.12 нет; 16:00 USD UoM Sentiment/Inflation Exp (medium)",
+ "warnings": [
+  "RR к TP1 1:1.63 < 1:2",
+  "лонг в D1 premium ~80% на входе (статистика: лонги >85% D1 0 из 6; здесь ниже порога)",
+  "16:00 USD UoM (medium) - не красная, но волатильность"
+ ]
+}
