@@ -5349,17 +5349,36 @@
   ],
   "cancel_rule": "H1 body close > 1453.02 до fill → снять неисполненные; L ≤ 1415.08 до fill → TP1 = 1400.92; L ≤ 1400.92 до fill → снять обе; после TP1 неисполненную часть снять; 23:59 → снять",
   "be_rule": "SL обеих частей → средний вход исполненных частей после TP1 или после M5 BOS↓ с protected high ниже L2 1437.35",
-  "status": "PENDING",
-  "filled_at": null,
-  "filled_legs": null,
+  "status": "OPEN",
+  "filled_at": "2026-12-18T11:45:00+01:00",
+  "filled_legs": "L1+L2",
   "closed_at": null,
   "result_r": null,
   "result_usd": null,
-  "closest_approach": 5.48,
+  "closest_approach": 0.0,
   "ambiguous": false,
   "adjusted": false,
   "review": null,
-  "last_checked": "2026-12-18T08:00:00+01:00",
-  "note": "SELL по D1 LH/LL (sweep D1 LH 1497.80 17.12, отказ) + H1 ↓ (CHoCH↓ 00:00, BOS↓ 03:00) против H4 ↑ (CHoCH↑ 17.12 09:00, HH 1508.54) — H4/H1 разошлись. D1 discount (L1 41.9%, L2 40.2%), premium внутреннего range (59.4%/56.0%). RR L1 к TP1 1:1.54 < 1:2. SL 1465.00 в 5.56$ над Asia high/H1 EQH 1459.44. Красных USD нет; UoM 16:00 (medium)."
+  "last_checked": "2026-12-18T14:00:00+01:00",
+  "note": "SELL по D1 LH/LL (sweep D1 LH 1497.80 17.12, отказ) + H1 ↓ (CHoCH↓ 00:00, BOS↓ 03:00) против H4 ↑ (CHoCH↑ 17.12 09:00, HH 1508.54) — H4/H1 разошлись. D1 discount (L1 41.9%, L2 40.2%), premium внутреннего range (59.4%/56.0%). RR L1 к TP1 1:1.54 < 1:2. SL 1465.00 в 5.56$ над Asia high/H1 EQH 1459.44. Красных USD нет; UoM 16:00 (medium).",
+  "l1_filled_at": "2026-12-18T11:45:00+01:00",
+  "l2_filled_at": "2026-12-18T11:45:00+01:00",
+  "tp1_conditional": "не включён: L min до fill 1421.69 (11:05) > 1415.08 — TP1 1415.08 / TP2 1400.92 / TP3 1388.40 по исходному плану",
+  "mae": {
+   "price": 1448.14,
+   "at": "2026-12-18T12:05:00+01:00",
+   "usd": -6.79,
+   "r": -0.29,
+   "to_sl_usd": 16.86
+  },
+  "mfe_since_fill": {
+   "price": 1431.21,
+   "at": "2026-12-18T13:55:00+01:00",
+   "usd": 10.14,
+   "r": 0.43
+  },
+  "be_armed": false,
+  "be_note": "TP1 1415.08 не взят (min после fill 1431.21); M5 BOS↓ 13:45 (close 1434.50 < 1436.10) — protected high 1443.01 (13:15) > L2 1437.35, условие не выполнено",
+  "midday_note": "18.12 14:08: держать по v3 — SL 1465.00 / TP1 1415.08 / TP2 1400.92 / TP3 1388.40 без изменений. Обе части M5 11:45 (H 1445.59). За: H1 OB 1437.68–1453.02 / OTE удержали (H 1448.14 = 68% тела, OTE 74.5%), H1 13:00 close 1431.55 вернулся под LH 1437.73 (пробой 11:00 не удержан), M5 CHoCH↓ 13:30 / BOS↓ 13:45. Против: H4 ↑ (HH 1508.54, protected low 1400.92), цена в H4 bull FVG 1410.47–1433.03. BE не взведён. Плавающий +7.02$/ETH (+0.30R) при 1434.33."
  }
 ]
