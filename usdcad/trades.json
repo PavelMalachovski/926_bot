@@ -2246,16 +2246,44 @@
   "price_at_creation": 1.44449,
   "created_at": "2026-12-18T13:05:00+01:00",
   "expires": "2026-12-18T23:59:00+01:00",
+  "status": "SL",
+  "filled_at": "2026-12-18T16:00:00+01:00",
+  "closed_at": "2026-12-18T18:00:00+01:00",
+  "result_r": -1.0,
+  "result_pips": -16.0,
+  "closest_approach": 0.0,
+  "ambiguous": false,
+  "adjusted": false,
+  "review": {
+   "cause": "ZONE_FAILED",
+   "note": "BUY 1.44285 в H1 OB 1.44225-1.44293 исполнен в H1 16:00 (low 1.44241), H1 17:00 закрылся телом 1.44166 под зоной, SL 1.44125 снят в 18:00 (low 1.44120). После SL максимум 1.44310 (без учёта воскресных спайков 1.44487) - TP1 1.44545 не взят. H4 после этого: BOS вниз 21.12 01:00 (close 1.44068 < 1.44087) - лонг-OB внутри H4 CHoCH вниз не удержал. Разрешено по H1: M5-окно начинается с 19.12."
+  },
+  "last_checked": "2026-12-21T07:00:00+01:00",
+  "note": "Лонг после H1 CHoCH вверх (close 12:00 1.44449 > LH 1.44429) и провала H4 CHoCH вниз: M5 OB 09:25 1.44254-1.44293 = 50% H1 плеча 1.44087->1.44491 (1.44289), над Strong Low 1.44225 и флипом Asia EQH 1.44239. SL 1.44125 = Strong Low - 10 pips. TP1 EQH 1.44536/48/54 (1.44545), TP2 H1 high 17.12 1.44708 (1.44705), TP3 PDH 1.44855 (1.44850). ⚠ RR TP1 1.63 < 2, D1 premium ~80% на входе. | 21.12: SL по H1 (M5 не покрывает пятницу)."
+ },
+ {
+  "id": "2026-12-21-am",
+  "side": "SELL",
+  "basis": "OB",
+  "entry": 1.44145,
+  "sl": 1.44325,
+  "tp1": 1.4398,
+  "rr_tp1": 0.92,
+  "zone_high": 1.44229,
+  "zone_low": 1.44133,
+  "price_at_creation": 1.44051,
+  "created_at": "2026-12-21T07:10:00+01:00",
+  "expires": "2026-12-21T23:59:00+01:00",
   "status": "PENDING",
   "filled_at": null,
   "closed_at": null,
   "result_r": null,
   "result_pips": null,
-  "closest_approach": 16.4,
+  "closest_approach": 9.4,
   "ambiguous": false,
   "adjusted": false,
   "review": null,
-  "last_checked": "2026-12-18T13:00:00+01:00",
-  "note": "Лонг после H1 CHoCH вверх (close 12:00 1.44449 > LH 1.44429) и провала H4 CHoCH вниз: M5 OB 09:25 1.44254-1.44293 = 50% H1 плеча 1.44087->1.44491 (1.44289), над Strong Low 1.44225 и флипом Asia EQH 1.44239. SL 1.44125 = Strong Low - 10 pips. TP1 EQH 1.44536/48/54 (1.44545), TP2 H1 high 17.12 1.44708 (1.44705), TP3 PDH 1.44855 (1.44850). ⚠ RR TP1 1.63 < 2, D1 premium ~80% на входе."
+  "last_checked": "2026-12-21T07:00:00+01:00",
+  "note": "SELL 1.2 pips над M5 EQH 1.44112/1.44133 (шорт-зеркало), под H1 OB 1.44197-1.44229 / Asia high; H4 BOS вниз 01:00, D1 bull HL 1.43294 цел (против D1-структуры), D1 72% premium."
  }
 ]
