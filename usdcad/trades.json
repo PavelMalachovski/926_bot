@@ -2274,16 +2274,18 @@
   "price_at_creation": 1.44051,
   "created_at": "2026-12-21T07:10:00+01:00",
   "expires": "2026-12-21T23:59:00+01:00",
-  "status": "PENDING",
-  "filled_at": null,
+  "status": "OPEN",
+  "filled_at": "2026-12-21T09:05:00+01:00",
   "closed_at": null,
   "result_r": null,
   "result_pips": null,
-  "closest_approach": 9.4,
+  "closest_approach": 0.0,
   "ambiguous": false,
   "adjusted": false,
   "review": null,
-  "last_checked": "2026-12-21T07:00:00+01:00",
-  "note": "SELL 1.2 pips над M5 EQH 1.44112/1.44133 (шорт-зеркало), под H1 OB 1.44197-1.44229 / Asia high; H4 BOS вниз 01:00, D1 bull HL 1.43294 цел (против D1-структуры), D1 72% premium."
+  "last_checked": "2026-12-21T13:00:00+01:00",
+  "note": "SELL 1.2 pips над M5 EQH 1.44112/1.44133 (шорт-зеркало), под H1 OB 1.44197-1.44229 / Asia high; H4 BOS вниз 01:00, D1 bull HL 1.43294 цел (против D1-структуры), D1 72% premium.",
+  "floating_pips": -5.5,
+  "floating_r": -0.31
  }
 ]
