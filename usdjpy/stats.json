@@ -16,14 +16,14 @@
  "total_pips": 117.9,
  "net_r": -0.75,
  "am": {
-  "orders": 29,
+  "orders": 28,
   "filled": 25,
   "tp": 9,
   "sl": 13,
   "total_r": -1.18
  },
  "pm": {
-  "orders": 33,
+  "orders": 34,
   "filled": 16,
   "tp": 8,
   "sl": 8,
@@ -76,6 +76,6 @@
  "unknown_est_r": {
   "2026-11-26-am": -0.91
  },
- "updated_at": "2026-12-23T07:05:00+01:00",
- "review": "23.12 am: 22-pm BUY 161.508 → CANCELLED (EQH 161.668 снят до fill по placement_rule; min подход 1.9 п). Закрытых 41 (17T/21S/3B): WR 44.7%, avg_r +0.05, ΣR +1.91, net_r −0.75. SL: ZONE_FAILED ×11, AGAINST_HTF ×7, NEWS_SPIKE ×2, UNCLEAR ×1. Правка (предложение, без изменений): не выдавать ордер против D1-позиции — BUY при D1 premium > 75% и SELL при D1 discount < 40%. Выдан 23-am BUY LIMIT 161.605 (M5 FVG + OTE 62%), SL 161.419, TP1 161.801 (RR 1.05)."
+ "updated_at": "2026-12-23T13:05:00+01:00",
+ "review": "23.12 pm: 23-am BUY 161.605 → CANCELLED 13:05 (не исполнен до 13:30 перед Core PCE; min подход 2.7 п). Закрытых 41 (17T/21S/3B): WR 44.7%, avg_r +0.05, ΣR +1.91, net_r −0.75. SL: ZONE_FAILED ×11, AGAINST_HTF ×7, NEWS_SPIKE ×2, UNCLEAR ×1. Хуже am (−1.18R) чем pm (+3.09R). Правка (предложение, без изменений): не выдавать ордер против D1-позиции — BUY при D1 premium > 75% и SELL при D1 discount < 40%. Выдан 23-pm BUY LIMIT 161.670 (H1 OB + OTE), SL 161.532, TP1 161.790 (RR 0.87), выставлять после 14:45."
 }
