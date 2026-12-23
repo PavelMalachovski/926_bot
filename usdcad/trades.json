@@ -2352,16 +2352,16 @@
   "price_at_creation": 1.43621,
   "created_at": "2026-12-23T07:10:00+01:00",
   "expires": "2026-12-23T23:59:00+01:00",
-  "status": "PENDING",
-  "filled_at": null,
+  "status": "OPEN",
+  "filled_at": "2026-12-23T08:30:00+01:00",
   "closed_at": null,
   "result_r": null,
   "result_pips": null,
-  "closest_approach": 9.9,
+  "closest_approach": 0.0,
   "ambiguous": false,
   "adjusted": false,
   "review": null,
-  "last_checked": "2026-12-23T07:00:00+01:00",
-  "note": "SELL по H4/H1 down в OTE 62-79% H1 плеча 1.43855->1.43340 (1.43659-1.43747) + M5 bear FVG 1.43683-1.43722 + низ H1 OB 08:00 1.43706, над EQH 1.43651/62 (свип). SL Strong High 1.43855 + 10 pips. TP1 EQL 1.43414/15, TP2 PDL 1.43340, TP3 D1 HL 1.43294. ⚠ RR TP1 1.28 < 2, D1 структура bull, 14:30 Core PCE/GDP/CAD GDP."
+  "last_checked": "2026-12-23T13:00:00+01:00",
+  "note": "SELL по H4/H1 down в OTE 62-79% H1 плеча 1.43855->1.43340 (1.43659-1.43747) + M5 bear FVG 1.43683-1.43722 + низ H1 OB 08:00 1.43706, над EQH 1.43651/62 (свип). SL Strong High 1.43855 + 10 pips. TP1 EQL 1.43414/15, TP2 PDL 1.43340, TP3 D1 HL 1.43294. ⚠ RR TP1 1.28 < 2, D1 структура bull, 14:30 Core PCE/GDP/CAD GDP. | 13:05: исполнен M5 08:30 (high 1.43737); MAE 6.8 pips (1.43788 09:05), MFE 12.4 (1.43596 10:10); сейчас 1.43718 (+0.2 pips). Оставить как есть; H1 close > 1.43822 -> закрыть; до 14:25 при <=1.43620 закрыть 50% и SL->BE."
  }
 ]
