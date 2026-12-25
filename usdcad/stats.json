@@ -1,23 +1,23 @@
 {
- "updated_at": "2026-12-25T07:10:00+01:00",
+ "updated_at": "2026-12-25T13:05:00+01:00",
  "orders": 81,
- "filled": 46,
+ "filled": 47,
  "tp": 14,
  "sl": 27,
  "be": 5,
- "open": 0,
- "pending": 1,
+ "open": 1,
+ "pending": 0,
  "expired": 12,
  "invalidated": 22,
  "unknown": 0,
  "winrate": 34.1,
- "fill_rate": 57.5,
+ "fill_rate": 58.0,
  "total_r": -8.22,
  "avg_r": -0.18,
  "total_pips": -159.3,
  "am": {
   "orders": 49,
-  "filled": 31,
+  "filled": 32,
   "tp": 8,
   "sl": 18,
   "total_r": -6.78
@@ -39,7 +39,7 @@
   },
   "worst": "FVG 3 TP / 11 SL / 3 BE (-6.59R); OB 5/10/1 (-4.65R); OTE 6/6/1 (+3.02R); BUY 7/13/2 (-5.39R), SELL 7/14/3 (-2.83R); am 8 TP / 18 SL (-6.78R) vs pm 6/9 (-1.44R).",
   "avg_r": -0.18,
-  "note": "25.12 07:05: 24.12 am BUY 1.43405 -> SL (−1R, ZONE_FAILED, сквозь demand в NY Сочельника). WR 34.1%, avg_r -0.18; ZONE_FAILED — главная причина SL (13).",
+  "note": "25.12 13:05: 25.12 am SELL 1.43610 исполнен 08:45 (спайк), OPEN +0.81R. 25.12 07:05: 24.12 am BUY 1.43405 -> SL (−1R, ZONE_FAILED, сквозь demand в NY Сочельника). WR 34.1%, avg_r -0.18; ZONE_FAILED — главная причина SL (13).",
   "proposal": "Вход только от OTE 62-79% H1 плеча (FVG/OB лишь как конфлюенция внутри OTE) и TP1 не ближе 1.5R — ордера с RR TP1 < 1.5 не выставлять (предложение, правила не меняю)."
  }
 }
