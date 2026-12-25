@@ -1,26 +1,26 @@
 {
- "updated_at": "2026-12-24T13:05:00+01:00",
- "orders": 80,
- "filled": 45,
+ "updated_at": "2026-12-25T07:10:00+01:00",
+ "orders": 81,
+ "filled": 46,
  "tp": 14,
- "sl": 26,
+ "sl": 27,
  "be": 5,
  "open": 0,
  "pending": 1,
  "expired": 12,
  "invalidated": 22,
  "unknown": 0,
- "winrate": 35.0,
- "fill_rate": 57.0,
- "total_r": -7.22,
- "avg_r": -0.16,
- "total_pips": -142.8,
+ "winrate": 34.1,
+ "fill_rate": 57.5,
+ "total_r": -8.22,
+ "avg_r": -0.18,
+ "total_pips": -159.3,
  "am": {
-  "orders": 48,
-  "filled": 30,
+  "orders": 49,
+  "filled": 31,
   "tp": 8,
-  "sl": 17,
-  "total_r": -5.78
+  "sl": 18,
+  "total_r": -6.78
  },
  "pm": {
   "orders": 32,
@@ -29,17 +29,17 @@
   "sl": 9,
   "total_r": -1.44
  },
- "last10": "SSSTSSSTTS",
+ "last10": "SSTSSSTTSS",
  "review": {
   "sl_causes": {
    "AGAINST_HTF": 11,
-   "ZONE_FAILED": 12,
+   "ZONE_FAILED": 13,
    "NEWS_SPIKE": 2,
    "UNCLEAR": 1
   },
-  "worst": "FVG 3 TP / 11 SL / 3 BE (-6.59R); OB 5/9/1 (-3.65R); OTE 6/6/1 (+3.02R); BUY 7/12/2 (-4.39R), SELL 7/14/3 (-2.83R); am 8 TP / 17 SL (-5.78R) vs pm 6/9 (-1.44R).",
-  "avg_r": -0.16,
-  "note": "24.12 13:05: закрытий нет; 24.12 am BUY 1.43405 PENDING (9.4 п), DEAD_RANGE 20.5 п. WR 35.0%, avg_r −0.16 — плюс только у OTE-основы.",
+  "worst": "FVG 3 TP / 11 SL / 3 BE (-6.59R); OB 5/10/1 (-4.65R); OTE 6/6/1 (+3.02R); BUY 7/13/2 (-5.39R), SELL 7/14/3 (-2.83R); am 8 TP / 18 SL (-6.78R) vs pm 6/9 (-1.44R).",
+  "avg_r": -0.18,
+  "note": "25.12 07:05: 24.12 am BUY 1.43405 -> SL (−1R, ZONE_FAILED, сквозь demand в NY Сочельника). WR 34.1%, avg_r -0.18; ZONE_FAILED — главная причина SL (13).",
   "proposal": "Вход только от OTE 62-79% H1 плеча (FVG/OB лишь как конфлюенция внутри OTE) и TP1 не ближе 1.5R — ордера с RR TP1 < 1.5 не выставлять (предложение, правила не меняю)."
  }
 }
