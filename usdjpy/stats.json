@@ -1,23 +1,23 @@
 {
  "orders": 63,
- "filled": 42,
+ "filled": 43,
  "tp": 18,
  "sl": 21,
  "be": 3,
- "open": 0,
- "pending": 1,
+ "open": 1,
+ "pending": 0,
  "expired": 15,
  "invalidated": 1,
  "unknown": 4,
  "winrate": 46.2,
- "fill_rate": 67.7,
+ "fill_rate": 68.3,
  "total_r": 2.56,
  "avg_r": 0.06,
  "total_pips": 127.2,
  "net_r": -0.2,
  "am": {
   "orders": 29,
-  "filled": 25,
+  "filled": 26,
   "tp": 9,
   "sl": 13,
   "total_r": -1.18
@@ -76,6 +76,6 @@
  "unknown_est_r": {
   "2026-11-26-am": -0.91
  },
- "updated_at": "2026-12-25T07:05:00+01:00",
- "review": "25.12 am: 24-pm BUY 161.895 → TP 16:55 (fill 15:15, +0.65R, +9.3 п). Закрытых 42 (18T/21S/3B): WR 46.2%, avg_r +0.06, ΣR +2.56, net_r -0.2. SL: ZONE_FAILED ×11, AGAINST_HTF ×7, NEWS_SPIKE ×2, UNCLEAR ×1. Хуже am чем pm. Правка (предложение, без изменений): не выдавать ордер против D1-позиции — BUY при D1 premium > 75% и SELL при D1 discount < 40%. Выдан 25-am BUY LIMIT 161.827 (OTE), SL 161.638, TP1 162.023 (RR 1.04, Ф1 pass) — под предложенную правку не прошёл бы (D1 80%)."
+ "updated_at": "2026-12-25T13:05:00+01:00",
+ "review": "25.12 pm: 25-am BUY 161.827 ИСПОЛНЕН 08:25, в работе (+0.58R на 13:00), оставлен как есть, выход по рынку 22:45 пт если не закрыт. 24-pm BUY 161.895 → TP 16:55 (fill 15:15, +0.65R, +9.3 п). Закрытых 42 (18T/21S/3B): WR 46.2%, avg_r +0.06, ΣR +2.56, net_r -0.2. SL: ZONE_FAILED ×11, AGAINST_HTF ×7, NEWS_SPIKE ×2, UNCLEAR ×1. Хуже am чем pm. Правка (предложение, без изменений): не выдавать ордер против D1-позиции — BUY при D1 premium > 75% и SELL при D1 discount < 40%."
 }

@@ -2765,18 +2765,19 @@
   "price_at_creation": 161.971,
   "created_at": "2026-12-25T07:05:00+01:00",
   "expires": "2026-12-25T23:59:00+01:00",
-  "status": "PENDING",
-  "filled_at": null,
+  "status": "OPEN",
+  "filled_at": "2026-12-25T08:25:00+01:00",
   "closed_at": null,
   "result_r": null,
   "result_pips": null,
-  "closest_approach": 14.4,
+  "closest_approach": 0.0,
   "ambiguous": false,
   "adjusted": false,
   "review": null,
-  "last_checked": "2026-12-25T07:00:00+01:00",
+  "last_checked": "2026-12-25T13:00:00+01:00",
   "risk_pips": 18.9,
   "d1_pos": 80,
-  "note": "BUY от OTE 62–79% H1-плеча 161.738→161.973 (62% = 161.827, 79% = 161.787) ∩ week open 161.790, под M5 EQL 161.865–161.872 (пул для свипа). SL = Strong Low 161.738 (спайк 04:05) −10 п, ниже PDL 161.714. TP1 Asia H/PDH EQH 162.023/162.027. ⚠ RR 1.04 < 1:2; D1 premium 80%; Christmas — тонкий рынок."
+  "note": "BUY от OTE 62–79% H1-плеча 161.738→161.973 (62% = 161.827, 79% = 161.787) ∩ week open 161.790, под M5 EQL 161.865–161.872 (пул для свипа). SL = Strong Low 161.738 (спайк 04:05) −10 п, ниже PDL 161.714. TP1 Asia H/PDH EQH 162.023/162.027. ⚠ RR 1.04 < 1:2; D1 premium 80%; Christmas — тонкий рынок. | ДЕНЬ: ИСПОЛНЕН 08:25 (M5 low 161.820), MAE 161.733 (08:35, −9.4 п, SL цел), MFE 162.011 (12:10, 1.2 п до TP1). В 13:00 161.936 = +10.9 п/+0.58R. Оставить как есть; не закрыта к 22:45 пт → закрыть по рынку (гэп выходных); H1 close < 161.733 → закрыть.",
+  "time_exit": "2026-12-25T22:45:00+01:00"
  }
 ]
