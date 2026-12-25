@@ -1,7 +1,7 @@
 {
- "orders": 62,
- "filled": 41,
- "tp": 17,
+ "orders": 63,
+ "filled": 42,
+ "tp": 18,
  "sl": 21,
  "be": 3,
  "open": 0,
@@ -9,14 +9,14 @@
  "expired": 15,
  "invalidated": 1,
  "unknown": 4,
- "winrate": 44.7,
- "fill_rate": 67.2,
- "total_r": 1.91,
- "avg_r": 0.05,
- "total_pips": 117.9,
- "net_r": -0.75,
+ "winrate": 46.2,
+ "fill_rate": 67.7,
+ "total_r": 2.56,
+ "avg_r": 0.06,
+ "total_pips": 127.2,
+ "net_r": -0.2,
  "am": {
-  "orders": 28,
+  "orders": 29,
   "filled": 25,
   "tp": 9,
   "sl": 13,
@@ -24,10 +24,10 @@
  },
  "pm": {
   "orders": 34,
-  "filled": 16,
-  "tp": 8,
+  "filled": 17,
+  "tp": 9,
   "sl": 8,
-  "total_r": 3.09
+  "total_r": 3.74
  },
  "v1": {
   "orders": 31,
@@ -54,7 +54,7 @@
   "net_r": -1.02,
   "avg_r": -0.12
  },
- "last10": "STSTSSSTSS",
+ "last10": "TSTSSSTSST",
  "experiment": {
   "rules": "v2.2",
   "started": "2026-11-06",
@@ -76,6 +76,6 @@
  "unknown_est_r": {
   "2026-11-26-am": -0.91
  },
- "updated_at": "2026-12-24T13:05:00+01:00",
- "review": "24.12 pm: 24-am BUY 161.776 → CANCELLED 09:10 (161.878 и 161.953 сняты до fill; min подход 6.4 п). Закрытых 41 (17T/21S/3B): WR 44.7%, avg_r +0.05, ΣR +1.91, net_r −0.75. SL: ZONE_FAILED ×11, AGAINST_HTF ×7, NEWS_SPIKE ×2, UNCLEAR ×1. Хуже am (−1.18R) чем pm (+3.09R). Правка (предложение, без изменений): не выдавать ордер против D1-позиции — BUY при D1 premium > 75% и SELL при D1 discount < 40% (24-pm BUY выдан при D1 79% — под эту правку не прошёл бы). Выдан 24-pm BUY LIMIT 161.895 (M5 OB+OTE), SL 161.752, TP1 161.988 (RR 0.65, Ф1 fail)."
+ "updated_at": "2026-12-25T07:05:00+01:00",
+ "review": "25.12 am: 24-pm BUY 161.895 → TP 16:55 (fill 15:15, +0.65R, +9.3 п). Закрытых 42 (18T/21S/3B): WR 46.2%, avg_r +0.06, ΣR +2.56, net_r -0.2. SL: ZONE_FAILED ×11, AGAINST_HTF ×7, NEWS_SPIKE ×2, UNCLEAR ×1. Хуже am чем pm. Правка (предложение, без изменений): не выдавать ордер против D1-позиции — BUY при D1 premium > 75% и SELL при D1 discount < 40%. Выдан 25-am BUY LIMIT 161.827 (OTE), SL 161.638, TP1 162.023 (RR 1.04, Ф1 pass) — под предложенную правку не прошёл бы (D1 80%)."
 }
