@@ -1,22 +1,22 @@
 {
- "updated_at": "2026-12-25T14:15:00+01:00",
- "orders": 97,
- "filled": 67,
+ "updated_at": "2026-12-26T08:20:00+01:00",
+ "orders": 98,
+ "filled": 68,
  "tp": 27,
  "sl": 27,
- "be": 13,
+ "be": 14,
  "open": 0,
  "pending": 1,
  "expired": 28,
  "invalidated": 1,
  "unknown": 0,
  "winrate": 50.0,
- "fill_rate": 69.8,
+ "fill_rate": 70.1,
  "total_r": 11.56,
  "avg_r": 0.17,
  "total_usd": 232.3,
  "am": {
-  "orders": 56,
+  "orders": 57,
   "filled": 42,
   "tp": 17,
   "sl": 13,
@@ -24,7 +24,7 @@
  },
  "pm": {
   "orders": 41,
-  "filled": 25,
+  "filled": 26,
   "tp": 10,
   "sl": 14,
   "total_r": 0.28
@@ -47,22 +47,22 @@
   "total_usd": 0
  },
  "v3": {
-  "orders": 60,
-  "filled": 47,
+  "orders": 61,
+  "filled": 48,
   "tp": 19,
   "sl": 19,
-  "be": 9,
+  "be": 10,
   "open": 0,
   "pending": 1,
   "expired": 12,
   "invalidated": 0,
   "unknown": 0,
   "winrate": 50.0,
-  "fill_rate": 79.7,
+  "fill_rate": 80.0,
   "total_r": 3.26,
   "avg_r": 0.07,
   "total_usd": 91.56
  },
- "last10": "BSSSBSSSTT",
- "review": "б) WR 50.0% (27TP/27SL) < 65% при 54 закрытых, avg_r +0.17, ΣR +11.56 — система в плюсе. В этом ране: 25-am BUY 1540.12/1548.12 → CANCELLED 09:40 (DEEP_ENTRY: откат 33% пути до 1565.12, 17.00$ до L2; удержал sweep EQL 1571.33 / H1 FVG 06:00, затем BOS↑ до 1625.73 без нас). Причины SL: AGAINST_HTF 15, ZONE_FAILED 10, STOP_HUNT 2. Хуже: BUY 6TP/12SL/3BE (−4.37R, WR 33.3%) против SELL 21TP/15SL/10BE (+15.93R, WR 58.3%); pm 10TP/14SL/1BE (+0.28R, WR 41.7%) против am 17TP/13SL/12BE (+11.28R, WR 56.7%); слабейшая ячейка — pm BUY 3TP/7SL (−3.61R; v3 2TP/5SL, −2.66R); am BUY v3 3TP/2SL/3BE (+2.24R). Basis: OB 7/6/4 (+4.02R), OTE∩OB 9/8/6 (+2.30R), FVG∩OTE 3/3/1 (+2.60R), FVG 4/6/1 (+0.65R), OB∩OTE 1/2/0 (−1.51R). v3: только L2 — 9TP/0SL/1BE (+5.49R), L1+L2 — 9TP/16SL/6BE (−0.98R), только L1 — 1TP/3SL/2BE (−1.25R). Недошедшие (EXPIRED+CANCELLED): NO_PULLBACK 27, DEEP_ENTRY 17, NEWS 2. Правка (предложение): П17 — дневной (pm) BUY не выдавать: без pm BUY WR 54.5% вместо 50.0%, ΣR +15.17 вместо +11.56. 25-pm — снова pm BUY (по v3 валиден, П17 не принят) — выдан с ⚠, станет очередной точкой для П17. П16, П15, П14, П12, П10, П8, П11 — в силе. в) fill 69.8% (67/96) ≥ 65% — разбор недошедших не требуется."
+ "last10": "SSSBSSSTTB",
+ "review": "б) WR 50.0% (27TP/27SL) < 65% при 54 закрытых (+14 BE), avg_r +0.17, ΣR +11.56 — система в плюсе. В этом ране: 25-pm BUY 1578.54/1586.54 → BE 0R (L2 14:15, L1 15:35; ралли до 1604.90 — 9.82$ не хватило до TP1 1614.72; BE по M5 BOS↑ 00:40, задет 01:10; без BE — SL 04:55, −1R). Причины SL: AGAINST_HTF 15, ZONE_FAILED 10, STOP_HUNT 2. Хуже: BUY 6TP/12SL/4BE (−4.37R, WR 33.3%) против SELL 21TP/15SL/10BE (+15.93R, WR 58.3%); pm 10TP/14SL/2BE (+0.28R, WR 41.7%) против am 17TP/13SL/12BE (+11.28R, WR 56.7%); слабейшая ячейка — pm BUY 3TP/7SL/1BE (−3.61R), лучшая — am SELL 14TP/8SL/9BE (+12.04R, WR 63.6%). Basis: OB 7/6/4 (+4.02R), OTE∩OB 9/8/6 (+2.30R), FVG∩OTE 3/3/1 (+2.60R), FVG 4/6/1 (+0.65R), OB∩OTE 1/2/1 (−1.51R). v3: только L2 — 9TP/0SL/1BE (+5.49R), L1+L2 — 9TP/16SL/7BE (−0.98R), только L1 — 1TP/3SL/2BE (−1.25R). Недошедшие (EXPIRED+CANCELLED): NO_PULLBACK 27, DEEP_ENTRY 17, NEWS 2. Правка (предложение): П17 — дневной (pm) BUY не выдавать: без pm BUY WR 54.5% вместо 50.0%, ΣR +15.17 вместо +11.56. 26-am — SELL против свингового H4/D1 (H4/H1 разошлись), выдан с ⚠. П16, П15, П14, П12, П10, П8, П11 — в силе. в) fill 70.1% (68/97) ≥ 65% — разбор недошедших не требуется."
 }
