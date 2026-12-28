@@ -1,26 +1,26 @@
 {
- "orders": 63,
+ "orders": 64,
  "filled": 43,
- "tp": 18,
+ "tp": 19,
  "sl": 21,
  "be": 3,
- "open": 1,
- "pending": 0,
+ "open": 0,
+ "pending": 1,
  "expired": 15,
  "invalidated": 1,
  "unknown": 4,
- "winrate": 46.2,
+ "winrate": 47.5,
  "fill_rate": 68.3,
- "total_r": 2.56,
- "avg_r": 0.06,
- "total_pips": 127.2,
- "net_r": -0.2,
+ "total_r": 3.6,
+ "avg_r": 0.08,
+ "total_pips": 146.8,
+ "net_r": 0.76,
  "am": {
-  "orders": 29,
+  "orders": 30,
   "filled": 26,
-  "tp": 9,
+  "tp": 10,
   "sl": 13,
-  "total_r": -1.18
+  "total_r": -0.14
  },
  "pm": {
   "orders": 34,
@@ -54,7 +54,7 @@
   "net_r": -1.02,
   "avg_r": -0.12
  },
- "last10": "TSTSSSTSST",
+ "last10": "STSSSTSSTT",
  "experiment": {
   "rules": "v2.2",
   "started": "2026-11-06",
@@ -76,6 +76,6 @@
  "unknown_est_r": {
   "2026-11-26-am": -0.91
  },
- "updated_at": "2026-12-25T13:05:00+01:00",
- "review": "25.12 pm: 25-am BUY 161.827 ИСПОЛНЕН 08:25, в работе (+0.58R на 13:00), оставлен как есть, выход по рынку 22:45 пт если не закрыт. 24-pm BUY 161.895 → TP 16:55 (fill 15:15, +0.65R, +9.3 п). Закрытых 42 (18T/21S/3B): WR 46.2%, avg_r +0.06, ΣR +2.56, net_r -0.2. SL: ZONE_FAILED ×11, AGAINST_HTF ×7, NEWS_SPIKE ×2, UNCLEAR ×1. Хуже am чем pm. Правка (предложение, без изменений): не выдавать ордер против D1-позиции — BUY при D1 premium > 75% и SELL при D1 discount < 40%."
+ "updated_at": "2026-12-28T07:05:00+01:00",
+ "review": "28.12 am: 25-am BUY 161.827 → TP 25.12 ~14:00 (+1.04R, +19.6 п; по H1, M5 за период фид не отдал). Закрытых 43 (19T/21S/3B): WR 47.5%, avg_r +0.08, ΣR +3.60. SL: ZONE_FAILED ×11, AGAINST_HTF ×7, NEWS_SPIKE ×2, UNCLEAR ×1; am хуже pm. Правка (предложение, без изменений): не выдавать ордер против D1-позиции — BUY при D1 premium > 75% и SELL при D1 discount < 40%. 28-am как раз такой случай (entry 78%) — выдан с ⚠ по текущим правилам."
 }
