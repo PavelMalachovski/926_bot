@@ -2433,16 +2433,16 @@
   "price_at_creation": 1.43538,
   "created_at": "2026-12-28T07:15:00+01:00",
   "expires": "2026-12-28T23:59:00+01:00",
-  "status": "PENDING",
-  "filled_at": null,
+  "status": "OPEN",
+  "filled_at": "2026-12-28T09:00:00+01:00",
   "closed_at": null,
   "result_r": null,
   "result_pips": null,
-  "closest_approach": 7.2,
+  "closest_approach": 0.0,
   "ambiguous": false,
   "adjusted": false,
   "review": null,
-  "last_checked": "2026-12-28T07:00:00+01:00",
-  "note": "SELL по H4/H1 down (H4 LH 1.44041 -> LL 1.43103, H1 LH 1.43687/1.43624) от H1 OB 24.12 13:00 (1.43595-1.43687) внутри H4 OB 24.12 09:00 (1.43538-1.43663), M5 OB 05:25 (1.43589-1.43600), под свипнутым в 05:00 EQH 1.43566-86 (high 1.43616) с M5 CHoCH 06:10 (<1.43511). SL над swept high 1.43616 +10 п / над LH 1.43687. TP1 над EQL/Asia low 1.43362-64, TP2 над PDL 1.43264, TP3 над PWL 1.43103. ⚠ RR TP1 1.96 < 2, против D1 bull, CAD bank holiday."
+  "last_checked": "2026-12-28T13:00:00+01:00",
+  "note": "SELL по H4/H1 down (H4 LH 1.44041 -> LL 1.43103, H1 LH 1.43687/1.43624) от H1 OB 24.12 13:00 (1.43595-1.43687) внутри H4 OB 24.12 09:00 (1.43538-1.43663), M5 OB 05:25 (1.43589-1.43600), под свипнутым в 05:00 EQH 1.43566-86 (high 1.43616) с M5 CHoCH 06:10 (<1.43511). SL над swept high 1.43616 +10 п / над LH 1.43687. TP1 над EQL/Asia low 1.43362-64, TP2 над PDL 1.43264, TP3 над PWL 1.43103. ⚠ RR TP1 1.96 < 2, против D1 bull, CAD bank holiday. | 13:05: до исполнения откат вниз до 1.43389 (08:35, 1.4 п до TP1, Asia low 1.43362 не снят); исполнен M5 09:00 (high 1.43657) после свипа Asia high 1.43616/PDH 1.43624; MAE 7.4 п (1.43684 09:50, EQH с LH 1.43687), H1 close > 1.43687 не было; сейчас 1.43618 (−0.8 п, −0.07R). Оставить как есть; M5 close < 1.43550 (BOS вниз) -> SL в BE 1.43610."
  }
 ]

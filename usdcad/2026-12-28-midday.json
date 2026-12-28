@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-28",
+ "created_at": "2026-12-28T13:05:00+01:00",
+ "price_at_creation": 1.43618,
+ "morning_status": "ИСПОЛНЕН, В РАБОТЕ",
+ "morning_order": {"id": "2026-12-28-am", "side": "SELL", "entry": 1.43610, "sl": 1.43730, "tp1": 1.43375, "tp2": 1.43275, "tp3": 1.43115,
+   "filled_at": "2026-12-28T09:00:00+01:00", "mae_pips": 7.4, "mae_price": 1.43684, "pre_fill_low": 1.43389,
+   "floating_pips": -0.8, "floating_r": -0.07, "invalidated": false},
+ "adjustments": {"decision": "оставить как есть", "sl": 1.43730, "tp1": 1.43375, "tp2": 1.43275, "tp3": 1.43115,
+   "be_rule": "M5 close < 1.43550 (BOS вниз под низ 3-часового боковика) -> SL в BE 1.43610",
+   "exit_rule": "H1 body close > 1.43687 -> закрыть по рынку"},
+ "setup_valid": false,
+ "bias": "short",
+ "order": null,
+ "invalidation": {"level": 1.43687, "rule": "H1 body close выше 1.43687 -> закрыть позицию"},
+ "levels": {"asia_high": 1.43616, "asia_low": 1.43362, "london_high": 1.43684, "london_low": 1.43389, "pdh": 1.43624, "pdl": 1.43264,
+   "pwh": 1.44416, "pwl": 1.43103, "eqh": 1.43684, "eql": 1.43363, "swept_today": ["asia_high 1.43616", "pdh 1.43624", "eqh 1.43586"]},
+ "h4_context": "H4 (ресемпл) down: LH 1.44041 -> LL 1.43103; цена в H4/H1 OB 1.43589-1.43687, EQH 1.43684 ≈ LH 1.43687 не пробит телом.",
+ "news": [{"time": "2026-12-30T20:00:00+01:00", "country": "USD", "title": "FOMC Meeting Minutes"}],
+ "warnings": ["новый ордер не выдаётся — утренняя позиция уже в зоне", "RR TP1 1.96 < 1:2", "против D1 bull", "CAD bank holiday — тонкий NY", "M5 BOS вверх в 09:00 (>1.43591) до исполнения — покупатели активны, SL всего 4.6 п над EQH 1.43684"]
+}

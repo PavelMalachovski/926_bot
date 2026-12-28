@@ -1,23 +1,23 @@
 {
- "updated_at": "2026-12-28T07:15:00+01:00",
+ "updated_at": "2026-12-28T13:05:00+01:00",
  "orders": 82,
- "filled": 47,
+ "filled": 48,
  "tp": 15,
  "sl": 27,
  "be": 5,
- "open": 0,
- "pending": 1,
+ "open": 1,
+ "pending": 0,
  "expired": 12,
  "invalidated": 22,
  "unknown": 0,
  "winrate": 35.7,
- "fill_rate": 58.0,
+ "fill_rate": 58.5,
  "total_r": -6.41,
  "avg_r": -0.14,
  "total_pips": -126.8,
  "am": {
   "orders": 50,
-  "filled": 32,
+  "filled": 33,
   "tp": 9,
   "sl": 18,
   "total_r": -4.97
@@ -39,7 +39,7 @@
   },
   "worst": "FVG 3 TP / 11 SL / 3 BE (-6.59R); OB 6/10/1 (-2.84R); OTE 6/6/1 (+3.02R); BUY 7/13/2 (-5.39R), SELL 8/14/3 (-1.02R); am 9 TP / 18 SL (-4.97R) vs pm 6/9 (-1.44R).",
   "avg_r": -0.14,
-  "note": "28.12 07:05: 25.12 am SELL 1.43610 -> TP1 1.43285 (+1.81R, по H1 — дыра в M5, ambiguous). WR 35.7%, avg_r -0.14; ZONE_FAILED (13) и AGAINST_HTF (11) — главные причины SL; fill_rate 58.0% — порог в) не задет.",
+  "note": "28.12 13:05: 28.12 am SELL 1.43610 исполнен 09:00, в работе (−0.07R). WR 35.7%, avg_r −0.14; ZONE_FAILED (13) и AGAINST_HTF (11) — главные причины SL; fill_rate 58.5% — порог в) не задет.",
   "proposal": "Вход только от OTE 62-79% H1 плеча (FVG/OB лишь как конфлюенция внутри OTE) и TP1 не ближе 1.5R — ордера с RR TP1 < 1.5 не выставлять (предложение, правила не меняю)."
  }
 }
