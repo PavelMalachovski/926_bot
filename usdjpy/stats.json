@@ -1,20 +1,21 @@
 {
+ "updated_at": "2026-12-29T07:10:00+01:00",
  "orders": 64,
- "filled": 43,
+ "filled": 44,
  "tp": 19,
  "sl": 21,
  "be": 3,
- "open": 0,
- "pending": 1,
+ "open": 1,
+ "pending": 0,
  "expired": 15,
  "invalidated": 1,
  "unknown": 4,
  "winrate": 47.5,
- "fill_rate": 68.3,
+ "fill_rate": 68.8,
  "total_r": 3.6,
  "avg_r": 0.08,
  "total_pips": 146.8,
- "net_r": 0.76,
+ "net_r": 0.72,
  "am": {
   "orders": 29,
   "filled": 26,
@@ -24,7 +25,7 @@
  },
  "pm": {
   "orders": 35,
-  "filled": 17,
+  "filled": 18,
   "tp": 9,
   "sl": 8,
   "total_r": 3.74
@@ -54,7 +55,18 @@
   "net_r": -1.02,
   "avg_r": -0.12
  },
- "last10": "STSSSTSSTT",
+ "v4": {
+  "orders": 0,
+  "filled": 0,
+  "tp": 0,
+  "sl": 0,
+  "be": 0,
+  "winrate": null,
+  "fill_rate": null,
+  "total_r": 0,
+  "net_r": 0,
+  "avg_r": null
+ },
  "experiment": {
   "rules": "v2.2",
   "started": "2026-11-06",
@@ -73,9 +85,9 @@
    "v2 / v2.1 (rules_v2.md, routine_prompt_v2.md) — не подтвердились на годе"
   ]
  },
+ "last10": "STSSSTSSTT",
+ "review": "v4: исполнено закрытых 0 из 40. Причины SL (v4): нет. Причины EXPIRED (v4): нет.",
  "unknown_est_r": {
   "2026-11-26-am": -0.91
- },
- "updated_at": "2026-12-28T13:05:00+01:00",
- "review": "28.12 pm: 28-am CANCELLED 07:15 (TP1 162.477 снят до fill, не дошла 29.8 п — без отмены тоже не исполнился бы: NO_PULLBACK до 162.913). Закрытых 43 (19T/21S/3B): WR 47.5%, avg_r +0.08, ΣR +3.60. SL: ZONE_FAILED ×11, AGAINST_HTF ×7, NEWS_SPIKE ×2, UNCLEAR ×1; am хуже pm. Правка (предложение, без изменений): не выдавать ордер против D1-позиции — BUY при D1 premium > 75% и SELL при D1 discount < 40%. 28-pm (D1 85%) выдан с ⚠ по текущим правилам."
+ }
 }

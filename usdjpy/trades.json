@@ -2831,19 +2831,20 @@
   "price_at_creation": 162.659,
   "created_at": "2026-12-28T13:05:00+01:00",
   "expires": "2026-12-28T23:59:00+01:00",
-  "status": "PENDING",
-  "filled_at": null,
+  "status": "OPEN",
+  "filled_at": "2026-12-28T14:00:00+01:00",
   "closed_at": null,
   "result_r": null,
   "result_pips": null,
-  "closest_approach": 6.3,
+  "closest_approach": 0,
   "ambiguous": false,
   "adjusted": false,
   "review": null,
-  "last_checked": "2026-12-28T13:00:00+01:00",
+  "last_checked": "2026-12-29T07:00:00+01:00",
   "risk_pips": 27.4,
   "d1_pos": 85,
   "placement_rule": "162.913 (TP1) снят до fill → TP1 = 163.046 (RR 1.64, Ф1 fail) → снять лимит",
-  "note": "BUY от низа H1 bull FVG 07:00–09:00 (162.596–162.675, заполнен до 162.639) ∩ OTE 62–79% London-плеча 162.422→162.913 (62% 162.609 / 79% 162.525) ∩ верх H4 FVG 162.284–162.639. SL = Strong Low/London L 162.422 −10 п. TP1 = EQH/London H 162.913 (11:10/11:15). ⚠ RR 1.16 < 1:2; D1 premium 85% (range 160.787–162.913); LATE_LEG (3 H1 BOS подряд); праздничный тонкий рынок; M5 внутр. CHoCH вниз 11:40 (LH 162.764)."
+  "note": "BUY от низа H1 bull FVG 07:00–09:00 (162.596–162.675, заполнен до 162.639) ∩ OTE 62–79% London-плеча 162.422→162.913 (62% 162.609 / 79% 162.525) ∩ верх H4 FVG 162.284–162.639. SL = Strong Low/London L 162.422 −10 п. TP1 = EQH/London H 162.913 (11:10/11:15). ⚠ RR 1.16 < 1:2; D1 premium 85% (range 160.787–162.913); LATE_LEG (3 H1 BOS подряд); праздничный тонкий рынок; M5 внутр. CHoCH вниз 11:40 (LH 162.764). | 29.12 УТРО: OPEN с 14:00 28.12 (low 162.523); после fill min 162.502, max 162.840; SL/TP1 не задеты, цена 162.751.",
+  "net_r": null
  }
 ]
