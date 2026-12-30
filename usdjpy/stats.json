@@ -1,21 +1,21 @@
 {
- "updated_at": "2026-12-29T13:05:00+01:00",
+ "updated_at": "2026-12-30T07:10:00+01:00",
  "orders": 64,
  "filled": 44,
  "tp": 19,
- "sl": 21,
+ "sl": 22,
  "be": 3,
- "open": 1,
+ "open": 0,
  "pending": 0,
  "expired": 15,
  "invalidated": 1,
  "unknown": 4,
- "winrate": 47.5,
+ "winrate": 46.3,
  "fill_rate": 68.8,
- "total_r": 3.6,
- "avg_r": 0.08,
- "total_pips": 146.8,
- "net_r": 0.72,
+ "total_r": 2.6,
+ "avg_r": 0.06,
+ "total_pips": 119.4,
+ "net_r": -0.4,
  "am": {
   "orders": 29,
   "filled": 26,
@@ -27,8 +27,8 @@
   "orders": 35,
   "filled": 18,
   "tp": 9,
-  "sl": 8,
-  "total_r": 3.74
+  "sl": 9,
+  "total_r": 2.74
  },
  "v1": {
   "orders": 29,
@@ -85,7 +85,7 @@
    "v2 / v2.1 (rules_v2.md, routine_prompt_v2.md) — не подтвердились на годе"
   ]
  },
- "last10": "STSSSTSSTT",
+ "last10": "TSSSTSSTTS",
  "review": "v4: исполнено закрытых 0 из 40. Причины SL (v4): нет. Причины EXPIRED (v4): нет.",
  "unknown_est_r": {
   "2026-11-26-am": -0.91
