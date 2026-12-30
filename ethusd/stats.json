@@ -1,28 +1,28 @@
 {
- "updated_at": "2026-12-29T14:05:00+01:00",
- "orders": 101,
+ "updated_at": "2026-12-30T08:07:00+01:00",
+ "orders": 102,
  "filled": 72,
  "tp": 27,
- "sl": 29,
+ "sl": 30,
  "be": 15,
- "open": 1,
- "pending": 0,
+ "open": 0,
+ "pending": 1,
  "expired": 28,
  "invalidated": 1,
  "unknown": 0,
- "winrate": 48.2,
+ "winrate": 47.4,
  "fill_rate": 71.3,
- "total_r": 9.56,
- "avg_r": 0.13,
- "total_usd": 198.41,
- "net_r": 3.72,
- "avg_net_r": 0.05,
+ "total_r": 8.56,
+ "avg_r": 0.12,
+ "total_usd": 179.23,
+ "net_r": 2.79,
+ "avg_net_r": 0.04,
  "am": {
-  "orders": 58,
+  "orders": 59,
   "filled": 44,
   "tp": 17,
-  "sl": 13,
-  "total_r": 11.28
+  "sl": 14,
+  "total_r": 10.28
  },
  "pm": {
   "orders": 43,
@@ -44,10 +44,10 @@
   "unknown": 0,
   "winrate": null,
   "fill_rate": 0.0,
-  "total_r": 0,
+  "total_r": 0.0,
   "avg_r": null,
-  "total_usd": 0,
-  "net_r": 0,
+  "total_usd": 0.0,
+  "net_r": 0.0,
   "avg_net_r": null
  },
  "v3": {
@@ -70,28 +70,30 @@
   "avg_net_r": -0.05
  },
  "v4": {
-  "orders": 1,
+  "orders": 2,
   "filled": 1,
   "tp": 0,
-  "sl": 0,
+  "sl": 1,
   "be": 0,
-  "open": 1,
-  "pending": 0,
+  "open": 0,
+  "pending": 1,
   "expired": 0,
   "invalidated": 0,
   "unknown": 0,
-  "winrate": null,
+  "winrate": 0.0,
   "fill_rate": 100.0,
-  "total_r": 0,
-  "avg_r": null,
-  "total_usd": 0,
-  "net_r": 0,
-  "avg_net_r": null
+  "total_r": -1.0,
+  "avg_r": -1.0,
+  "total_usd": -19.18,
+  "net_r": -1.08,
+  "avg_net_r": -1.08
  },
- "last10": "BSSSTTBBSS",
+ "last10": "SSSTTBBSSS",
  "review": {
-  "v4_closed_of_40": 0,
-  "v4_sl_causes": {},
+  "v4_closed_of_40": 1,
+  "v4_sl_causes": {
+   "ZONE_FAILED": 1
+  },
   "v4_expired_causes": {}
  }
 }
