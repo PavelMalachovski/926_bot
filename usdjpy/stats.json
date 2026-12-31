@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-30T13:05:00+01:00",
- "orders": 64,
+ "updated_at": "2026-12-31T07:06:00+01:00",
+ "orders": 65,
  "filled": 44,
  "tp": 19,
  "sl": 22,
  "be": 3,
  "open": 0,
- "pending": 0,
+ "pending": 1,
  "expired": 15,
  "invalidated": 1,
  "unknown": 4,
@@ -17,7 +17,7 @@
  "total_pips": 119.4,
  "net_r": -0.4,
  "am": {
-  "orders": 29,
+  "orders": 30,
   "filled": 26,
   "tp": 10,
   "sl": 13,
@@ -47,16 +47,16 @@
   "tp": 2,
   "sl": 3,
   "be": 0,
-  "total_r": -0.59,
-  "unknown": 2,
-  "pending": 0,
   "winrate": 40.0,
   "fill_rate": 62.5,
+  "total_r": -0.59,
   "net_r": -1.02,
-  "avg_r": -0.12
+  "avg_r": -0.12,
+  "pending": 0,
+  "unknown": 2
  },
  "v4": {
-  "orders": 0,
+  "orders": 1,
   "filled": 0,
   "tp": 0,
   "sl": 0,
@@ -65,7 +65,9 @@
   "fill_rate": null,
   "total_r": 0,
   "net_r": 0,
-  "avg_r": null
+  "avg_r": null,
+  "pending": 1,
+  "unknown": 0
  },
  "experiment": {
   "rules": "v2.2",
