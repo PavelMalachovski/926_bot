@@ -1,24 +1,24 @@
 {
- "updated_at": "2026-12-31T07:06:00+01:00",
+ "updated_at": "2026-12-31T13:05:00+01:00",
  "orders": 65,
- "filled": 44,
+ "filled": 45,
  "tp": 19,
  "sl": 22,
  "be": 3,
- "open": 0,
- "pending": 1,
+ "open": 1,
+ "pending": 0,
  "expired": 15,
  "invalidated": 1,
  "unknown": 4,
  "winrate": 46.3,
- "fill_rate": 68.8,
+ "fill_rate": 69.2,
  "total_r": 2.6,
  "avg_r": 0.06,
  "total_pips": 119.4,
  "net_r": -0.4,
  "am": {
   "orders": 30,
-  "filled": 26,
+  "filled": 27,
   "tp": 10,
   "sl": 13,
   "total_r": -0.14
@@ -57,17 +57,18 @@
  },
  "v4": {
   "orders": 1,
-  "filled": 0,
+  "filled": 1,
   "tp": 0,
   "sl": 0,
   "be": 0,
   "winrate": null,
-  "fill_rate": null,
+  "fill_rate": 100.0,
   "total_r": 0,
   "net_r": 0,
   "avg_r": null,
-  "pending": 1,
-  "unknown": 0
+  "pending": 0,
+  "unknown": 0,
+  "open": 1
  },
  "experiment": {
   "rules": "v2.2",
@@ -88,7 +89,7 @@
   ]
  },
  "last10": "TSSSTSSTTS",
- "review": "v4: исполнено закрытых 0 из 40. Причины SL (v4): нет. Причины EXPIRED (v4): нет.",
+ "review": "v4: исполнено закрытых 0 из 40 (в работе 1). Причины SL (v4): нет. Причины EXPIRED (v4): нет.",
  "unknown_est_r": {
   "2026-11-26-am": -0.91
  }
