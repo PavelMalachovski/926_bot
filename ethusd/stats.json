@@ -1,11 +1,11 @@
 {
- "updated_at": "2027-01-01T14:08:00+01:00",
+ "updated_at": "2027-01-02T08:08:00+01:00",
  "orders": 102,
  "filled": 73,
  "tp": 27,
  "sl": 30,
- "be": 15,
- "open": 1,
+ "be": 16,
+ "open": 0,
  "pending": 0,
  "expired": 28,
  "invalidated": 1,
@@ -15,7 +15,7 @@
  "total_r": 8.56,
  "avg_r": 0.12,
  "total_usd": 179.23,
- "net_r": 2.79,
+ "net_r": 2.72,
  "avg_net_r": 0.04,
  "am": {
   "orders": 59,
@@ -74,8 +74,8 @@
   "filled": 2,
   "tp": 0,
   "sl": 1,
-  "be": 0,
-  "open": 1,
+  "be": 1,
+  "open": 0,
   "pending": 0,
   "expired": 0,
   "invalidated": 0,
@@ -83,14 +83,14 @@
   "winrate": 0.0,
   "fill_rate": 100.0,
   "total_r": -1.0,
-  "avg_r": -1.0,
+  "avg_r": -0.5,
   "total_usd": -19.18,
-  "net_r": -1.08,
-  "avg_net_r": -1.08
+  "net_r": -1.15,
+  "avg_net_r": -0.58
  },
- "last10": "SSSTTBBSSS",
+ "last10": "SSTTBBSSSB",
  "review": {
-  "v4_closed_of_40": 1,
+  "v4_closed_of_40": 2,
   "v4_sl_causes": {
    "ZONE_FAILED": 1
   },
